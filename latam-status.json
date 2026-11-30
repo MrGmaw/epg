@@ -1,24 +1,24 @@
 {
   "version": "0.2.71",
-  "generated_at": "2026-11-29T12:48:12.650571-05:00",
+  "generated_at": "2026-11-29T21:47:17.576222-05:00",
   "source_commit": "00525d44cf07713c0a433c018b7f50113f0aa98f",
-  "github_run_id": "46291520369",
+  "github_run_id": "46342498108",
   "github_run_attempt": "1",
   "base_date": "2026-11-29",
   "window_days": 7,
   "mitv_local_days": 2,
   "gatotv_requested_days": 7,
   "channels": 44,
-  "programmes": 2842,
+  "programmes": 2798,
   "programme_counts": {
-    "Canal.TC.Televisión.ec": 67,
+    "Canal.TC.Televisión.ec": 68,
     "Canal.Gamavisión.ec": 53,
     "Canal.RTS.ec": 49,
     "Canal.TVE.Internacional.(Televisión.Española).ec": 55,
     "TeleamazonasQuito.ec": 199,
     "TeleamazonasGuayaquil.ec": 201,
     "Ecuavisa.ec": 33,
-    "EcuavisaInternacional.ec": 73,
+    "EcuavisaInternacional.ec": 86,
     "TVC.ec": 156,
     "Canal.CNN.en.Español.ec": 61,
     "NTN24.co": 45,
@@ -36,25 +36,25 @@
     "Star-Channel.co": 31,
     "Warner-channel.co": 58,
     "HBO-Family.co": 27,
-    "Canal24Horas.es": 156,
-    "La1.es": 100,
-    "Clan.es": 443,
+    "Canal24Horas.es": 152,
+    "La1.es": 99,
+    "Clan.es": 390,
     "MakroDigitalTV.ec": 201,
     "Canal.Ecuador.TV.ec": 69,
-    "NBC6-Miami.us": 89,
-    "ABC-Miami.us": 92,
-    "CBS.(WCBS).New.York,.NY.us": 231,
-    "OromarTV.ec": 35,
-    "TVEStarHD.es": 76,
+    "NBC6-Miami.us": 117,
+    "ABC-Miami.us": 123,
+    "CBS.(WCBS).New.York,.NY.us": 230,
+    "OromarTV.ec": 38,
+    "TVEStarHD.es": 73,
     "AsambleaNacional.ec": 63,
     "Canal.Elgourmet.ar": 90,
-    "Canal.ESPN.ec": 72,
-    "Canal.ESPN2.ec": 75,
-    "Canal.ESPN3.ec": 69,
-    "Canal.ESPN4.ec": 103,
-    "Canal.ESPN5.ec": 63,
-    "Canal.ESPN6.ec": 56,
-    "Canal.ESPN7.ec": 56
+    "Canal.ESPN.ec": 69,
+    "Canal.ESPN2.ec": 72,
+    "Canal.ESPN3.ec": 65,
+    "Canal.ESPN4.ec": 100,
+    "Canal.ESPN5.ec": 59,
+    "Canal.ESPN6.ec": 55,
+    "Canal.ESPN7.ec": 55
   },
   "mitv_source_days": {
     "Canal.TVE.Internacional.(Televisión.Española).ec": 3,
@@ -81,28 +81,28 @@
   },
   "gatotv_daily_counts": {
     "Canal24Horas.es": {
-      "2026-11-29": 26,
-      "2026-11-30": 28,
-      "2026-12-01": 26,
+      "2026-11-29": 24,
+      "2026-11-30": 29,
+      "2026-12-01": 27,
       "2026-12-02": 28,
-      "2026-12-03": 27,
-      "2026-12-04": 21
+      "2026-12-03": 28,
+      "2026-12-04": 20
     },
     "La1.es": {
-      "2026-11-29": 18,
-      "2026-11-30": 19,
+      "2026-11-29": 19,
+      "2026-11-30": 20,
       "2026-12-01": 20,
-      "2026-12-02": 9,
-      "2026-12-03": 18,
-      "2026-12-04": 16
+      "2026-12-02": 11,
+      "2026-12-03": 19,
+      "2026-12-04": 15
     },
     "Clan.es": {
-      "2026-11-29": 60,
+      "2026-11-29": 61,
       "2026-11-30": 74,
       "2026-12-01": 71,
       "2026-12-02": 70,
-      "2026-12-03": 89,
-      "2026-12-04": 79
+      "2026-12-03": 71,
+      "2026-12-04": 43
     }
   },
   "gatotv_source_timezones": {
@@ -262,8 +262,8 @@
     "ecuador_tv_official_api": "https://www.ecuadortv.ec/api/schedule/today",
     "ecuador_tv_official_page": "https://www.ecuadortv.ec/programas",
     "epgshare_miami": {
-      "NBC6-Miami.us": ".cache/previous-latam.xml",
-      "ABC-Miami.us": ".cache/previous-latam.xml"
+      "NBC6-Miami.us": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
+      "ABC-Miami.us": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz"
     },
     "v039": {
       "CBS.(WCBS).New.York,.NY.us": "https://www.tvpassport.com/tv-listings/stations/cbs-wcbs-new-york-ny-hd/4555",
@@ -376,14 +376,14 @@
       "2026-12-04",
       "2026-12-05"
     ],
-    "official_programmes": 20,
+    "official_programmes": 21,
     "fallback_programmes_kept": 47,
     "replaced_programmes": 19,
-    "programmes": 67,
+    "programmes": 68,
     "daily": {
       "2026-11-29": {
-        "scraped_programmes": 20,
-        "span_hours": 23.5,
+        "scraped_programmes": 21,
+        "span_hours": 23.0,
         "accepted": true
       },
       "2026-11-30": {
@@ -421,7 +421,7 @@
       {
         "target_date": "2026-11-29",
         "parsed_date": "2026-11-29",
-        "programmes": 20,
+        "programmes": 21,
         "mode": "rendered-text",
         "clicked": false
       },
@@ -560,11 +560,11 @@
   },
   "miami_epg": {
     "provider": "EPGShare US_LOCALS1",
-    "source": ".cache/previous-latam.xml",
-    "source_mode": "previous-latam-fallback",
+    "source": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
+    "source_mode": "epgshare-live",
     "output_timezone": "America/Guayaquil",
     "manual_offset_minutes": 0,
-    "primary_error": "No se pudo obtener EPGShare US_LOCALS1: intento 1: Couldn't find end of Start Tag epis, line 1315681, column 10 (epg, line 1315681) | intento 2: Couldn't find end of Start Tag epis, line 1315681, column 10 (epg, line 1315681) | intento 3: Couldn't find end of Start Tag epis, line 1315681, column 10 (epg, line 1315681)",
+    "primary_error": null,
     "channels": {
       "NBC6-Miami.us": {
         "display_name": "NBC 6 Miami",
@@ -572,12 +572,12 @@
         "network": "NBC",
         "website": "https://www.nbcmiami.com/tv-schedule/",
         "source_channel_id": "WTVJ-DT.us_locals1",
-        "source": ".cache/previous-latam.xml",
-        "source_mode": "previous-latam-fallback",
+        "source": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
+        "source_mode": "epgshare-live",
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 89,
+        "programmes": 117,
         "window_start": "2026-11-29",
         "window_days": 7
       },
@@ -587,12 +587,12 @@
         "network": "ABC",
         "website": "https://wsvn.com/abc-miami-18/",
         "source_channel_id": "WSVN-DT2.us_locals1",
-        "source": ".cache/previous-latam.xml",
-        "source_mode": "previous-latam-fallback",
+        "source": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
+        "source_mode": "epgshare-live",
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 92,
+        "programmes": 123,
         "window_start": "2026-11-29",
         "window_days": 7
       }
@@ -612,11 +612,11 @@
         ],
         "source_timezone": "America/New_York / explicit XMLTV offset",
         "output_timezone": "America/Guayaquil",
-        "programmes": 231
+        "programmes": 230
       },
       "OromarTV.ec": {
-        "mode": "americatvlistings-live",
-        "source": "https://americatvlistings.com/es/ec-ECT/oromar-tv",
+        "mode": "americatvguide-live",
+        "source": "https://americatvguide.com/es/ec/channel/oromar_tv",
         "fallback_sources": [
           "https://americatvguide.com/es/ec/channel/oromar_tv",
           "bundled-weekly-grid-2026-08-29",
@@ -624,8 +624,8 @@
         ],
         "source_timezone": "America/Guayaquil",
         "output_timezone": "America/Guayaquil",
-        "programmes": 35,
-        "loaded_days": 2
+        "programmes": 38,
+        "loaded_days": 3
       }
     },
     "logos": [
@@ -665,12 +665,12 @@
       "degraded-uncovered-day-placeholder"
     ],
     "runner_timezone": {
-      "timezone": "America/New_York",
+      "timezone": "America/Los_Angeles",
       "source": "ipapi"
     },
     "loaded_source_days": 3,
-    "programmes": 76,
-    "cached_programmes_available": 51,
+    "programmes": 73,
+    "cached_programmes_available": 76,
     "cache_policy": "fresh source preferred; exact-date cache fills gaps; uncovered days use explicit unavailable placeholders",
     "field_validation": {
       "date": "2026-08-30",
@@ -744,7 +744,7 @@
     "source": "GatoTV Ecuador",
     "output_timezone": "America/Guayaquil",
     "manual_offset_minutes": 0,
-    "programmes_total": 494,
+    "programmes_total": 475,
     "channel_status": {
       "Canal.ESPN.ec": {
         "channel_id": "Canal.ESPN.ec",
@@ -759,7 +759,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 72,
+        "programmes": 69,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN.ec.png",
         "logo_source": "cache"
@@ -777,7 +777,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 75,
+        "programmes": 72,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN2.ec.png",
         "logo_source": "cache"
@@ -795,7 +795,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 69,
+        "programmes": 65,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN3.ec.png",
         "logo_source": "cache"
@@ -813,7 +813,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 103,
+        "programmes": 100,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN4.ec.png",
         "logo_source": "cache"
@@ -831,7 +831,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 63,
+        "programmes": 59,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN5.ec.png",
         "logo_source": "cache"
@@ -849,7 +849,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 56,
+        "programmes": 55,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN6.ec.png",
         "logo_source": "cache"
@@ -867,7 +867,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 56,
+        "programmes": 55,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN7.ec.png",
         "logo_source": "cache"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:47:28.539685-05:00",
+  "generated_at": "2026-11-29T21:43:38.591694-05:00",
   "base_date": "2026-11-29",
   "sources": {
     "epgshare": "https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz",
@@ -11,15 +11,15 @@
     "ecuador_tv_official_api": "https://www.ecuadortv.ec/api/schedule/today",
     "ecuador_tv_official_page": "https://www.ecuadortv.ec/programas"
   },
-  "ecuavisa_internacional_days": 4,
+  "ecuavisa_internacional_days": 5,
   "cnn_en_espanol_days": 2,
   "ntn24_days": 2,
   "channels": 95,
-  "programmes": 10629,
+  "programmes": 10642,
   "teleamazonas_quito": 199,
   "teleamazonas_guayaquil": 201,
   "ecuavisa": 47,
-  "ecuavisa_internacional": 73,
+  "ecuavisa_internacional": 86,
   "tvc": 156,
   "cnn_en_espanol": 61,
   "ntn24": 45,
