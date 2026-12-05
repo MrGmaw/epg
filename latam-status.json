@@ -1,27 +1,27 @@
 {
   "version": "0.2.71",
-  "generated_at": "2026-12-04T05:39:34.718911-05:00",
+  "generated_at": "2026-12-04T21:54:19.272930-05:00",
   "source_commit": "00525d44cf07713c0a433c018b7f50113f0aa98f",
-  "github_run_id": "47317821912",
+  "github_run_id": "47470127311",
   "github_run_attempt": "1",
   "base_date": "2026-12-04",
   "window_days": 7,
   "mitv_local_days": 2,
   "gatotv_requested_days": 7,
   "channels": 44,
-  "programmes": 2905,
+  "programmes": 2914,
   "programme_counts": {
-    "Canal.TC.Televisión.ec": 71,
+    "Canal.TC.Televisión.ec": 80,
     "Canal.Gamavisión.ec": 52,
     "Canal.RTS.ec": 63,
     "Canal.TVE.Internacional.(Televisión.Española).ec": 55,
     "TeleamazonasQuito.ec": 198,
     "TeleamazonasGuayaquil.ec": 200,
     "Ecuavisa.ec": 44,
-    "EcuavisaInternacional.ec": 87,
+    "EcuavisaInternacional.ec": 108,
     "TVC.ec": 156,
     "Canal.CNN.en.Español.ec": 54,
-    "NTN24.co": 44,
+    "NTN24.co": 25,
     "CanalRCN.co": 34,
     "CaracolTV.co": 34,
     "Canal.Elgourmet.ec": 86,
@@ -30,31 +30,31 @@
     "TV.Publica.canal.7.ar": 36,
     "Telefe.ar": 33,
     "Deutsche.Welle.cl": 96,
-    "hgtv.ar": 86,
+    "hgtv.ar": 85,
     "France24Espanol.fr": 222,
     "Antena3-America.co": 30,
     "Star-Channel.co": 28,
     "Warner-channel.co": 64,
     "HBO-Family.co": 28,
     "Canal24Horas.es": 200,
-    "La1.es": 101,
+    "La1.es": 100,
     "Clan.es": 423,
     "MakroDigitalTV.ec": 202,
     "Canal.Ecuador.TV.ec": 64,
-    "NBC6-Miami.us": 92,
-    "ABC-Miami.us": 84,
-    "CBS.(WCBS).New.York,.NY.us": 227,
-    "OromarTV.ec": 35,
+    "NBC6-Miami.us": 122,
+    "ABC-Miami.us": 113,
+    "CBS.(WCBS).New.York,.NY.us": 225,
+    "OromarTV.ec": 36,
     "TVEStarHD.es": 87,
     "AsambleaNacional.ec": 63,
     "Canal.Elgourmet.ar": 86,
     "Canal.ESPN.ec": 69,
     "Canal.ESPN2.ec": 81,
-    "Canal.ESPN3.ec": 58,
-    "Canal.ESPN4.ec": 110,
+    "Canal.ESPN3.ec": 56,
+    "Canal.ESPN4.ec": 123,
     "Canal.ESPN5.ec": 66,
     "Canal.ESPN6.ec": 52,
-    "Canal.ESPN7.ec": 44
+    "Canal.ESPN7.ec": 48
   },
   "mitv_source_days": {
     "Canal.TVE.Internacional.(Televisión.Española).ec": 3,
@@ -90,8 +90,8 @@
     },
     "La1.es": {
       "2026-12-04": 21,
-      "2026-12-05": 19,
-      "2026-12-06": 15,
+      "2026-12-05": 17,
+      "2026-12-06": 16,
       "2026-12-07": 18,
       "2026-12-08": 20,
       "2026-12-09": 8
@@ -375,14 +375,14 @@
       "2026-12-09",
       "2026-12-10"
     ],
-    "official_programmes": 22,
+    "official_programmes": 31,
     "fallback_programmes_kept": 49,
     "replaced_programmes": 22,
-    "programmes": 71,
+    "programmes": 80,
     "daily": {
       "2026-12-04": {
-        "scraped_programmes": 22,
-        "span_hours": 23.0,
+        "scraped_programmes": 31,
+        "span_hours": 23.5,
         "accepted": true
       },
       "2026-12-05": {
@@ -420,7 +420,7 @@
       {
         "target_date": "2026-12-04",
         "parsed_date": "2026-12-04",
-        "programmes": 22,
+        "programmes": 31,
         "mode": "rendered-text",
         "clicked": false
       },
@@ -576,7 +576,7 @@
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 92,
+        "programmes": 122,
         "window_start": "2026-12-04",
         "window_days": 7
       },
@@ -591,7 +591,7 @@
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 84,
+        "programmes": 113,
         "window_start": "2026-12-04",
         "window_days": 7
       }
@@ -611,11 +611,11 @@
         ],
         "source_timezone": "America/New_York / explicit XMLTV offset",
         "output_timezone": "America/Guayaquil",
-        "programmes": 227
+        "programmes": 225
       },
       "OromarTV.ec": {
-        "mode": "americatvlistings-live",
-        "source": "https://americatvlistings.com/es/ec-ECT/oromar-tv",
+        "mode": "americatvguide-live",
+        "source": "https://americatvguide.com/es/ec/channel/oromar_tv",
         "fallback_sources": [
           "https://americatvguide.com/es/ec/channel/oromar_tv",
           "bundled-weekly-grid-2026-08-29",
@@ -623,8 +623,8 @@
         ],
         "source_timezone": "America/Guayaquil",
         "output_timezone": "America/Guayaquil",
-        "programmes": 35,
-        "loaded_days": 2
+        "programmes": 36,
+        "loaded_days": 3
       }
     },
     "logos": [
@@ -669,7 +669,7 @@
     },
     "loaded_source_days": 3,
     "programmes": 87,
-    "cached_programmes_available": 59,
+    "cached_programmes_available": 87,
     "cache_policy": "fresh source preferred; exact-date cache fills gaps; uncovered days use explicit unavailable placeholders",
     "field_validation": {
       "date": "2026-08-30",
@@ -743,7 +743,7 @@
     "source": "GatoTV Ecuador",
     "output_timezone": "America/Guayaquil",
     "manual_offset_minutes": 0,
-    "programmes_total": 480,
+    "programmes_total": 495,
     "channel_status": {
       "Canal.ESPN.ec": {
         "channel_id": "Canal.ESPN.ec",
@@ -794,7 +794,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 58,
+        "programmes": 56,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN3.ec.png",
         "logo_source": "cache"
@@ -812,7 +812,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 110,
+        "programmes": 123,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN4.ec.png",
         "logo_source": "cache"
@@ -866,7 +866,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 44,
+        "programmes": 48,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN7.ec.png",
         "logo_source": "cache"
