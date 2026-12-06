@@ -1,17 +1,17 @@
 {
   "version": "0.2.71",
-  "generated_at": "2026-12-05T12:57:54.060059-05:00",
+  "generated_at": "2026-12-05T21:19:52.265709-05:00",
   "source_commit": "00525d44cf07713c0a433c018b7f50113f0aa98f",
-  "github_run_id": "47550756309",
+  "github_run_id": "47597556934",
   "github_run_attempt": "1",
   "base_date": "2026-12-05",
   "window_days": 7,
   "mitv_local_days": 2,
   "gatotv_requested_days": 7,
   "channels": 44,
-  "programmes": 2931,
+  "programmes": 2917,
   "programme_counts": {
-    "Canal.TC.Televisión.ec": 78,
+    "Canal.TC.Televisión.ec": 71,
     "Canal.Gamavisión.ec": 52,
     "Canal.RTS.ec": 62,
     "Canal.TVE.Internacional.(Televisión.Española).ec": 54,
@@ -28,9 +28,9 @@
     "Canal.History.co": 61,
     "Canal.History.2.co": 52,
     "TV.Publica.canal.7.ar": 35,
-    "Telefe.ar": 26,
+    "Telefe.ar": 21,
     "Deutsche.Welle.cl": 101,
-    "hgtv.ar": 87,
+    "hgtv.ar": 85,
     "France24Espanol.fr": 230,
     "Antena3-America.co": 38,
     "Star-Channel.co": 28,
@@ -43,8 +43,8 @@
     "Canal.Ecuador.TV.ec": 66,
     "NBC6-Miami.us": 120,
     "ABC-Miami.us": 114,
-    "CBS.(WCBS).New.York,.NY.us": 230,
-    "OromarTV.ec": 26,
+    "CBS.(WCBS).New.York,.NY.us": 217,
+    "OromarTV.ec": 49,
     "TVEStarHD.es": 60,
     "AsambleaNacional.ec": 63,
     "Canal.Elgourmet.ar": 86,
@@ -375,13 +375,13 @@
       "2026-12-10",
       "2026-12-11"
     ],
-    "official_programmes": 31,
+    "official_programmes": 24,
     "fallback_programmes_kept": 47,
     "replaced_programmes": 31,
-    "programmes": 78,
+    "programmes": 71,
     "daily": {
       "2026-12-05": {
-        "scraped_programmes": 31,
+        "scraped_programmes": 24,
         "span_hours": 23.5,
         "accepted": true
       },
@@ -420,7 +420,7 @@
       {
         "target_date": "2026-12-05",
         "parsed_date": "2026-12-05",
-        "programmes": 31,
+        "programmes": 24,
         "mode": "rendered-text",
         "clicked": false
       },
@@ -611,7 +611,7 @@
         ],
         "source_timezone": "America/New_York / explicit XMLTV offset",
         "output_timezone": "America/Guayaquil",
-        "programmes": 230
+        "programmes": 217
       },
       "OromarTV.ec": {
         "mode": "americatvlistings-live",
@@ -623,8 +623,8 @@
         ],
         "source_timezone": "America/Guayaquil",
         "output_timezone": "America/Guayaquil",
-        "programmes": 26,
-        "loaded_days": 2
+        "programmes": 49,
+        "loaded_days": 3
       }
     },
     "logos": [
@@ -669,7 +669,7 @@
     },
     "loaded_source_days": 2,
     "programmes": 60,
-    "cached_programmes_available": 56,
+    "cached_programmes_available": 60,
     "cache_policy": "fresh source preferred; exact-date cache fills gaps; uncovered days use explicit unavailable placeholders",
     "field_validation": {
       "date": "2026-08-30",
