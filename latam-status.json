@@ -1,60 +1,60 @@
 {
   "version": "0.2.71",
-  "generated_at": "2026-12-12T20:09:32.510015-05:00",
+  "generated_at": "2026-12-13T19:52:41.939317-05:00",
   "source_commit": "00525d44cf07713c0a433c018b7f50113f0aa98f",
-  "github_run_id": "49049455044",
+  "github_run_id": "49187767695",
   "github_run_attempt": "1",
-  "base_date": "2026-12-12",
+  "base_date": "2026-12-13",
   "window_days": 7,
   "mitv_local_days": 2,
   "gatotv_requested_days": 7,
   "channels": 44,
-  "programmes": 2699,
+  "programmes": 2654,
   "programme_counts": {
-    "Canal.TC.Televisión.ec": 70,
-    "Canal.Gamavisión.ec": 52,
-    "Canal.RTS.ec": 62,
-    "Canal.TVE.Internacional.(Televisión.Española).ec": 60,
-    "TeleamazonasQuito.ec": 198,
-    "TeleamazonasGuayaquil.ec": 200,
-    "Ecuavisa.ec": 48,
-    "EcuavisaInternacional.ec": 85,
+    "Canal.TC.Televisión.ec": 44,
+    "Canal.Gamavisión.ec": 30,
+    "Canal.RTS.ec": 38,
+    "Canal.TVE.Internacional.(Televisión.Española).ec": 63,
+    "TeleamazonasQuito.ec": 199,
+    "TeleamazonasGuayaquil.ec": 201,
+    "Ecuavisa.ec": 31,
+    "EcuavisaInternacional.ec": 79,
     "TVC.ec": 156,
-    "Canal.CNN.en.Español.ec": 63,
-    "NTN24.co": 49,
-    "CanalRCN.co": 39,
-    "CaracolTV.co": 32,
+    "Canal.CNN.en.Español.ec": 61,
+    "NTN24.co": 45,
+    "CanalRCN.co": 37,
+    "CaracolTV.co": 33,
     "Canal.Elgourmet.ec": 86,
-    "Canal.History.co": 59,
-    "Canal.History.2.co": 53,
-    "TV.Publica.canal.7.ar": 36,
-    "Telefe.ar": 22,
-    "Deutsche.Welle.cl": 101,
-    "hgtv.ar": 86,
-    "France24Espanol.fr": 109,
-    "Antena3-America.co": 52,
-    "Star-Channel.co": 29,
-    "Warner-channel.co": 58,
-    "HBO-Family.co": 29,
-    "Canal24Horas.es": 169,
-    "La1.es": 81,
-    "Clan.es": 347,
-    "MakroDigitalTV.ec": 202,
-    "Canal.Ecuador.TV.ec": 66,
-    "NBC6-Miami.us": 119,
-    "ABC-Miami.us": 123,
-    "CBS.(WCBS).New.York,.NY.us": 234,
-    "OromarTV.ec": 49,
-    "TVEStarHD.es": 55,
+    "Canal.History.co": 61,
+    "Canal.History.2.co": 51,
+    "TV.Publica.canal.7.ar": 32,
+    "Telefe.ar": 31,
+    "Deutsche.Welle.cl": 96,
+    "hgtv.ar": 85,
+    "France24Espanol.fr": 220,
+    "Antena3-America.co": 43,
+    "Star-Channel.co": 31,
+    "Warner-channel.co": 60,
+    "HBO-Family.co": 28,
+    "Canal24Horas.es": 149,
+    "La1.es": 79,
+    "Clan.es": 338,
+    "MakroDigitalTV.ec": 201,
+    "Canal.Ecuador.TV.ec": 46,
+    "NBC6-Miami.us": 116,
+    "ABC-Miami.us": 125,
+    "CBS.(WCBS).New.York,.NY.us": 220,
+    "OromarTV.ec": 59,
+    "TVEStarHD.es": 57,
     "AsambleaNacional.ec": 63,
-    "Canal.Elgourmet.ar": 85,
-    "Canal.ESPN.ec": 49,
-    "Canal.ESPN2.ec": 51,
-    "Canal.ESPN3.ec": 41,
-    "Canal.ESPN4.ec": 75,
+    "Canal.Elgourmet.ar": 86,
+    "Canal.ESPN.ec": 54,
+    "Canal.ESPN2.ec": 52,
+    "Canal.ESPN3.ec": 44,
+    "Canal.ESPN4.ec": 83,
     "Canal.ESPN5.ec": 44,
-    "Canal.ESPN6.ec": 43,
-    "Canal.ESPN7.ec": 38
+    "Canal.ESPN6.ec": 42,
+    "Canal.ESPN7.ec": 41
   },
   "mitv_source_days": {
     "Canal.TVE.Internacional.(Televisión.Española).ec": 3,
@@ -67,7 +67,7 @@
     "Telefe.ar": 3,
     "Deutsche.Welle.cl": 3,
     "hgtv.ar": 3,
-    "France24Espanol.fr": 2,
+    "France24Espanol.fr": 3,
     "Antena3-America.co": 3,
     "Star-Channel.co": 3,
     "Warner-channel.co": 3,
@@ -81,25 +81,25 @@
   },
   "gatotv_daily_counts": {
     "Canal24Horas.es": {
-      "2026-12-12": 47,
       "2026-12-13": 50,
       "2026-12-14": 28,
       "2026-12-15": 26,
-      "2026-12-16": 18
+      "2026-12-16": 28,
+      "2026-12-17": 17
     },
     "La1.es": {
-      "2026-12-12": 19,
       "2026-12-13": 15,
       "2026-12-14": 19,
       "2026-12-15": 20,
-      "2026-12-16": 8
+      "2026-12-16": 9,
+      "2026-12-17": 16
     },
     "Clan.es": {
-      "2026-12-12": 53,
       "2026-12-13": 55,
-      "2026-12-14": 87,
-      "2026-12-15": 87,
-      "2026-12-16": 65
+      "2026-12-14": 73,
+      "2026-12-15": 72,
+      "2026-12-16": 73,
+      "2026-12-17": 65
     }
   },
   "gatotv_source_timezones": {
@@ -134,15 +134,10 @@
     "queries": 42,
     "successful_queries": 42,
     "api_errors": [],
-    "dynamic_programmes": 202,
+    "dynamic_programmes": 201,
     "weekly_programmes_replaced": 197,
-    "programmes": 202,
+    "programmes": 201,
     "daily": {
-      "2026-12-12": {
-        "programmes": 25,
-        "coverage_hours": 21.73,
-        "full_day": true
-      },
       "2026-12-13": {
         "programmes": 28,
         "coverage_hours": 22.23,
@@ -172,16 +167,21 @@
         "programmes": 32,
         "coverage_hours": 21.25,
         "full_day": true
+      },
+      "2026-12-19": {
+        "programmes": 26,
+        "coverage_hours": 21.73,
+        "full_day": true
       }
     },
     "full_dynamic_dates": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ]
   },
   "logos_manifest": "manifest.json",
@@ -209,7 +209,7 @@
       "2026-12-14"
     ],
     "official_programmes": 0,
-    "fallback_programmes_kept": 65,
+    "fallback_programmes_kept": 43,
     "fallback_programmes_replaced": 0,
     "official_sources": [],
     "verified_evening_programmes": 0,
@@ -362,30 +362,25 @@
     "mode": "official-rendered-primary+existing-latam-fallback",
     "renderer": "selenium-chrome-headless",
     "official_dates": [
-      "2026-12-12"
+      "2026-12-13"
     ],
     "fallback_dates": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
-    "official_programmes": 24,
-    "fallback_programmes_kept": 46,
-    "replaced_programmes": 29,
-    "programmes": 70,
+    "official_programmes": 21,
+    "fallback_programmes_kept": 23,
+    "replaced_programmes": 23,
+    "programmes": 44,
     "daily": {
-      "2026-12-12": {
-        "scraped_programmes": 24,
-        "span_hours": 23.5,
-        "accepted": true
-      },
       "2026-12-13": {
-        "scraped_programmes": 0,
-        "span_hours": 0.0,
-        "accepted": false
+        "scraped_programmes": 21,
+        "span_hours": 23.0,
+        "accepted": true
       },
       "2026-12-14": {
         "scraped_programmes": 0,
@@ -411,20 +406,19 @@
         "scraped_programmes": 0,
         "span_hours": 0.0,
         "accepted": false
+      },
+      "2026-12-19": {
+        "scraped_programmes": 0,
+        "span_hours": 0.0,
+        "accepted": false
       }
     },
     "attempts": [
       {
-        "target_date": "2026-12-12",
-        "parsed_date": "2026-12-12",
-        "programmes": 24,
-        "mode": "rendered-text",
-        "clicked": false
-      },
-      {
         "target_date": "2026-12-13",
-        "programmes": 0,
-        "mode": "weekday-tab-not-found",
+        "parsed_date": "2026-12-13",
+        "programmes": 21,
+        "mode": "rendered-text",
         "clicked": false
       },
       {
@@ -456,6 +450,12 @@
         "programmes": 0,
         "mode": "weekday-tab-not-found",
         "clicked": false
+      },
+      {
+        "target_date": "2026-12-19",
+        "programmes": 0,
+        "mode": "weekday-tab-not-found",
+        "clicked": false
       }
     ],
     "errors": []
@@ -470,25 +470,25 @@
     "mode": "official-api-today+existing-guide-other-days",
     "fetch_method": "requests",
     "http_status": 200,
-    "body_chars": 23014,
+    "body_chars": 25780,
     "official_dates": [
-      "2026-12-12"
+      "2026-12-13"
     ],
-    "official_api_programmes": 23,
-    "replaced_programmes": 23,
-    "programmes": 66,
+    "official_api_programmes": 25,
+    "replaced_programmes": 24,
+    "programmes": 46,
     "daily": {
-      "2026-12-12": {
-        "api_programmes": 23,
+      "2026-12-13": {
+        "api_programmes": 25,
         "span_hours": 23.0,
         "accepted": true,
         "reason": "accepted"
       }
     },
     "parser": {
-      "dicts_scanned": 93,
-      "candidate_records": 23,
-      "selected_rows": 23,
+      "dicts_scanned": 105,
+      "candidate_records": 26,
+      "selected_rows": 25,
       "selected_keys": [
         {
           "title_key": "programDetails.name",
@@ -573,8 +573,8 @@
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 119,
-        "window_start": "2026-12-12",
+        "programmes": 116,
+        "window_start": "2026-12-13",
         "window_days": 7
       },
       "ABC-Miami.us": {
@@ -588,8 +588,8 @@
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 123,
-        "window_start": "2026-12-12",
+        "programmes": 125,
+        "window_start": "2026-12-13",
         "window_days": 7
       }
     }
@@ -600,7 +600,7 @@
     "manual_offset_minutes": 0,
     "channels": {
       "CBS.(WCBS).New.York,.NY.us": {
-        "mode": "tvpassport-live:cbs-wcbs-new-york-ny-hd/4555;pages=9",
+        "mode": "tvpassport-live:cbs-wcbs-new-york-ny-hd/4555;pages=8",
         "source": "https://www.tvpassport.com/tv-listings/stations/cbs-wcbs-new-york-ny-hd/4555",
         "fallback_sources": [
           "https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz",
@@ -608,7 +608,7 @@
         ],
         "source_timezone": "America/New_York / explicit XMLTV offset",
         "output_timezone": "America/Guayaquil",
-        "programmes": 234
+        "programmes": 220
       },
       "OromarTV.ec": {
         "mode": "americatvlistings-live",
@@ -620,7 +620,7 @@
         ],
         "source_timezone": "America/Guayaquil",
         "output_timezone": "America/Guayaquil",
-        "programmes": 49,
+        "programmes": 59,
         "loaded_days": 3
       }
     },
@@ -665,8 +665,8 @@
       "source": "ipapi"
     },
     "loaded_source_days": 2,
-    "programmes": 55,
-    "cached_programmes_available": 54,
+    "programmes": 57,
+    "cached_programmes_available": 28,
     "cache_policy": "fresh source preferred; exact-date cache fills gaps; uncovered days use explicit unavailable placeholders",
     "field_validation": {
       "date": "2026-08-30",
@@ -720,7 +720,7 @@
     "output_timezone": "America/Guayaquil",
     "manual_offset_minutes": 0,
     "loaded_source_days": 3,
-    "programmes": 85,
+    "programmes": 86,
     "mi_tv_error": null,
     "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.Elgourmet.ar.png",
     "logo_source": "discovered",
@@ -740,7 +740,7 @@
     "source": "GatoTV Ecuador",
     "output_timezone": "America/Guayaquil",
     "manual_offset_minutes": 0,
-    "programmes_total": 341,
+    "programmes_total": 360,
     "channel_status": {
       "Canal.ESPN.ec": {
         "channel_id": "Canal.ESPN.ec",
@@ -755,7 +755,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 49,
+        "programmes": 54,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN.ec.png",
         "logo_source": "cache"
@@ -773,7 +773,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 51,
+        "programmes": 52,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN2.ec.png",
         "logo_source": "cache"
@@ -791,7 +791,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 41,
+        "programmes": 44,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN3.ec.png",
         "logo_source": "cache"
@@ -809,7 +809,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 75,
+        "programmes": 83,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN4.ec.png",
         "logo_source": "cache"
@@ -845,7 +845,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 43,
+        "programmes": 42,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN6.ec.png",
         "logo_source": "cache"
@@ -863,7 +863,7 @@
         "modes_used": [
           "ampm-runner-geo-table-fallback"
         ],
-        "programmes": 38,
+        "programmes": 41,
         "gatotv_error": null,
         "logo_url": "https://mrgmaw.github.io/epg/logos/Canal.ESPN7.ec.png",
         "logo_source": "cache"
