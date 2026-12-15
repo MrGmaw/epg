@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:51:49.342520-05:00",
-  "base_date": "2026-12-13",
+  "generated_at": "2026-12-15T01:35:46.919955-05:00",
+  "base_date": "2026-12-15",
   "sources": {
     "epgshare": "https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz",
     "teleamazonas": "https://www.teleamazonas.com/programacion/",
@@ -15,47 +15,47 @@
   "cnn_en_espanol_days": 2,
   "ntn24_days": 2,
   "channels": 95,
-  "programmes": 9107,
+  "programmes": 11323,
   "teleamazonas_quito": 199,
-  "teleamazonas_guayaquil": 201,
-  "ecuavisa": 47,
-  "ecuavisa_internacional": 79,
+  "teleamazonas_guayaquil": 200,
+  "ecuavisa": 55,
+  "ecuavisa_internacional": 66,
   "tvc": 156,
-  "cnn_en_espanol": 61,
-  "ntn24": 45,
+  "cnn_en_espanol": 48,
+  "ntn24": 39,
   "tvc_source_mode": "official",
   "epgshare_resilient_channels": {
     "Canal.TC.Televisión.ec": {
       "name": "TC Televisión",
       "source": "epgshare",
-      "programmes": 46
+      "programmes": 61
     },
     "Canal.Gamavisión.ec": {
       "name": "Gamavisión",
       "source": "epgshare",
-      "programmes": 30
+      "programmes": 57
     },
     "Canal.RTS.ec": {
       "name": "RTS",
       "source": "epgshare",
-      "programmes": 38
+      "programmes": 61
     },
     "Canal.Ecuador.TV.ec": {
       "name": "Ecuador TV",
       "source": "epgshare",
-      "programmes": 43
+      "programmes": 64
     },
     "Ecuavisa.ec": {
       "name": "Ecuavisa",
       "source": "epgshare",
-      "programmes": 31
+      "programmes": 41
     }
   },
   "tc_source_mode": "epgshare",
-  "tc_programmes": 46,
+  "tc_programmes": 61,
   "version": "0.2.71",
   "programme_counts": {
-    "Canal.Ecuador.TV.ec": 66
+    "Canal.Ecuador.TV.ec": 88
   },
   "ecuador_tv_epg": {
     "version": "0.2.71",
@@ -67,25 +67,25 @@
     "mode": "official-api-today+existing-guide-other-days",
     "fetch_method": "requests",
     "http_status": 200,
-    "body_chars": 25780,
+    "body_chars": 24647,
     "official_dates": [
-      "2026-12-13"
+      "2026-12-15"
     ],
-    "official_api_programmes": 25,
-    "replaced_programmes": 24,
-    "programmes": 66,
+    "official_api_programmes": 24,
+    "replaced_programmes": 23,
+    "programmes": 88,
     "daily": {
-      "2026-12-13": {
-        "api_programmes": 25,
-        "span_hours": 23.0,
+      "2026-12-15": {
+        "api_programmes": 24,
+        "span_hours": 23.5,
         "accepted": true,
         "reason": "accepted"
       }
     },
     "parser": {
-      "dicts_scanned": 105,
-      "candidate_records": 26,
-      "selected_rows": 25,
+      "dicts_scanned": 97,
+      "candidate_records": 24,
+      "selected_rows": 24,
       "selected_keys": [
         {
           "title_key": "programDetails.name",
