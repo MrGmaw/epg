@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:14:19.510719-05:00",
+  "generated_at": "2026-12-20T19:23:10.922923-05:00",
   "base_date": "2026-12-20",
   "sources": {
     "epgshare": "https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz",
@@ -15,11 +15,11 @@
   "cnn_en_espanol_days": 2,
   "ntn24_days": 2,
   "channels": 95,
-  "programmes": 10889,
+  "programmes": 10884,
   "teleamazonas_quito": 199,
   "teleamazonas_guayaquil": 201,
   "ecuavisa": 58,
-  "ecuavisa_internacional": 63,
+  "ecuavisa_internacional": 58,
   "tvc": 156,
   "cnn_en_espanol": 61,
   "ntn24": 45,
