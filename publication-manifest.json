@@ -1,21 +1,21 @@
 {
   "version": "0.2.71",
   "source_commit": "00525d44cf07713c0a433c018b7f50113f0aa98f",
-  "github_run_id": "51875379697",
+  "github_run_id": "51969646368",
   "github_run_attempt": "1",
-  "generated_at": "2026-12-25T20:09:46.308383-05:00",
+  "generated_at": "2026-12-26T10:41:38.758985-05:00",
   "files": {
     "latam.xml": {
-      "sha256": "fb4b253765144e0b49b2017eacda6a4c04d9b1dfe5dbc3af8e3965d22ce4a7a3",
-      "bytes": 1031893
+      "sha256": "288a73f85c3b2ccc9d6ae229d5c82184ab00170702c8f2b65cba1396213c05d5",
+      "bytes": 1005779
     },
     "latam.xml.gz": {
-      "sha256": "34139c20ce72904a89960696810a3ca5ad5f077163f459c6365d08c302369b50",
-      "bytes": 167791
+      "sha256": "0d62eb9f673aac7eb5ef9c659b9333e9eac8716d5cdc40447df61d6601f5bc53",
+      "bytes": 157195
     },
     "latam-status.json": {
-      "sha256": "739c5d5e5e8b3f460bcdce990b7b380c1e37ce1141e46b631902b04b359af777",
-      "bytes": 29155
+      "sha256": "6dd9ce3ab023b16a73a1ea990f9215c7e1d8b4357617e4861302bda4c1e29012",
+      "bytes": 29205
     }
   }
 }
