@@ -1,17 +1,17 @@
 {
   "version": "0.2.71",
-  "generated_at": "2026-12-27T11:09:11.144453-05:00",
+  "generated_at": "2026-12-27T20:03:38.822674-05:00",
   "source_commit": "00525d44cf07713c0a433c018b7f50113f0aa98f",
-  "github_run_id": "52135148928",
+  "github_run_id": "52199270853",
   "github_run_attempt": "1",
   "base_date": "2026-12-27",
   "window_days": 7,
   "mitv_local_days": 2,
   "gatotv_requested_days": 7,
   "channels": 44,
-  "programmes": 2958,
+  "programmes": 2952,
   "programme_counts": {
-    "Canal.TC.Televisión.ec": 73,
+    "Canal.TC.Televisión.ec": 68,
     "Canal.Gamavisión.ec": 52,
     "Canal.RTS.ec": 60,
     "Canal.TVE.Internacional.(Televisión.Española).ec": 58,
@@ -30,7 +30,7 @@
     "TV.Publica.canal.7.ar": 37,
     "Telefe.ar": 30,
     "Deutsche.Welle.cl": 97,
-    "hgtv.ar": 86,
+    "hgtv.ar": 85,
     "France24Espanol.fr": 218,
     "Antena3-America.co": 37,
     "Star-Channel.co": 32,
@@ -41,10 +41,10 @@
     "Clan.es": 475,
     "MakroDigitalTV.ec": 201,
     "Canal.Ecuador.TV.ec": 69,
-    "NBC6-Miami.us": 83,
-    "ABC-Miami.us": 92,
-    "CBS.(WCBS).New.York,.NY.us": 224,
-    "OromarTV.ec": 37,
+    "NBC6-Miami.us": 112,
+    "ABC-Miami.us": 120,
+    "CBS.(WCBS).New.York,.NY.us": 215,
+    "OromarTV.ec": 60,
     "TVEStarHD.es": 82,
     "AsambleaNacional.ec": 63,
     "Canal.Elgourmet.ar": 86,
@@ -58,7 +58,7 @@
   },
   "mitv_source_days": {
     "Canal.TVE.Internacional.(Televisión.Española).ec": 3,
-    "CanalRCN.co": 2,
+    "CanalRCN.co": 3,
     "CaracolTV.co": 3,
     "Canal.Elgourmet.ec": 3,
     "Canal.History.co": 3,
@@ -376,14 +376,14 @@
       "2027-01-01",
       "2027-01-02"
     ],
-    "official_programmes": 26,
+    "official_programmes": 21,
     "fallback_programmes_kept": 47,
     "replaced_programmes": 23,
-    "programmes": 73,
+    "programmes": 68,
     "daily": {
       "2026-12-27": {
-        "scraped_programmes": 26,
-        "span_hours": 23.5,
+        "scraped_programmes": 21,
+        "span_hours": 22.92,
         "accepted": true
       },
       "2026-12-28": {
@@ -421,7 +421,7 @@
       {
         "target_date": "2026-12-27",
         "parsed_date": "2026-12-27",
-        "programmes": 26,
+        "programmes": 21,
         "mode": "rendered-text",
         "clicked": false
       },
@@ -577,7 +577,7 @@
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 83,
+        "programmes": 112,
         "window_start": "2026-12-27",
         "window_days": 7
       },
@@ -592,7 +592,7 @@
         "source_timezone_policy": "XMLTV offset; America/New_York fallback",
         "output_timezone": "America/Guayaquil",
         "manual_offset_minutes": 0,
-        "programmes": 92,
+        "programmes": 120,
         "window_start": "2026-12-27",
         "window_days": 7
       }
@@ -612,7 +612,7 @@
         ],
         "source_timezone": "America/New_York / explicit XMLTV offset",
         "output_timezone": "America/Guayaquil",
-        "programmes": 224
+        "programmes": 215
       },
       "OromarTV.ec": {
         "mode": "americatvlistings-live",
@@ -624,8 +624,8 @@
         ],
         "source_timezone": "America/Guayaquil",
         "output_timezone": "America/Guayaquil",
-        "programmes": 37,
-        "loaded_days": 2
+        "programmes": 60,
+        "loaded_days": 3
       }
     },
     "logos": [
@@ -670,7 +670,7 @@
     },
     "loaded_source_days": 3,
     "programmes": 82,
-    "cached_programmes_available": 56,
+    "cached_programmes_available": 82,
     "cache_policy": "fresh source preferred; exact-date cache fills gaps; uncovered days use explicit unavailable placeholders",
     "field_validation": {
       "date": "2026-08-30",
