@@ -16308,7 +16308,7 @@
       <value>6.0</value>
     </star-rating>
   </programme>
-  <programme start="20261229003000 -0600" stop="20261229010000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229003000 -0500" stop="20261229013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261229003000 -0600" stop="20261229010000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Talking Movies</title>
     <sub-title lang="es">American Cinema Special</sub-title>
   </programme>
@@ -17038,7 +17038,7 @@
   <programme start="20261229012800 -0600" stop="20261229013900 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Steven Universe: Futuro</title>
   </programme>
-  <programme start="20261229013000 -0500" stop="20261229023000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261229013000 -0500" stop="20261229023000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">De Lunes a Lunes (RP)</title></programme><programme start="20261229013000 -0600" stop="20261229022000 -0600" channel="Canal.AXN.(Ecuador).ec">
+  <programme start="20261229013000 -0500" stop="20261229020000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261229013000 -0500" stop="20261229023000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">De Lunes a Lunes (RP)</title></programme><programme start="20261229013000 -0600" stop="20261229022000 -0600" channel="Canal.AXN.(Ecuador).ec">
     <title lang="es">Maratón Criminal Minds</title>
     <sub-title lang="es">To Hell... and Back 1</sub-title>
   </programme>
@@ -17365,7 +17365,7 @@
     <title lang="es">La Pequeña Pandilla</title>
     <sub-title lang="es">El hombre de nieve</sub-title>
   </programme>
-  <programme start="20261229020000 -0500" stop="20261229030000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261229020000 -0500" stop="20261229030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20261229020000 -0600" stop="20261229023000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229020000 -0500" stop="20261229030000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261229020000 -0500" stop="20261229030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261229020000 -0500" stop="20261229030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20261229020000 -0600" stop="20261229023000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261229020000 -0600" stop="20261229023000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -17637,7 +17637,7 @@
   <programme start="20261229022700 -0600" stop="20261229024000 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Steven universe</title>
   </programme>
-  <programme start="20261229023000 -0500" stop="20261229030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261229023000 -0500" stop="20261229030000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Nacional (RP)</title></programme><programme start="20261229023000 -0600" stop="20261229030000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229023000 -0500" stop="20261229030000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Nacional (RP)</title></programme><programme start="20261229023000 -0600" stop="20261229030000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Review</title>
     <sub-title lang="es">The Biggest Stories</sub-title>
   </programme>
@@ -17934,7 +17934,7 @@
   <programme start="20261229025700 -0600" stop="20261229030000 -0600" channel="Canal.TNT.(Ecuador).ec">
     <title lang="es">TNT Buzz</title>
   </programme>
-  <programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="TVC.ec"><title lang="es">Gran Hotel</title></programme><programme start="20261229030000 -0500" stop="20261229031500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261229030000 -0600" stop="20261229033000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261229030000 -0500" stop="20261229050000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229030000 -0500" stop="20261229040000 -0500" channel="TVC.ec"><title lang="es">Gran Hotel</title></programme><programme start="20261229030000 -0500" stop="20261229031500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261229030000 -0600" stop="20261229033000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261229030000 -0600" stop="20261229030600 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
@@ -18559,7 +18559,7 @@
     <title lang="es">Cobra Kai</title>
     <sub-title lang="es">Party Time</sub-title>
   </programme>
-  <programme start="20261229040000 -0500" stop="20261229050000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261229040000 -0500" stop="20261229060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261229040000 -0500" stop="20261229050000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261229040000 -0500" stop="20261229050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20261229040000 -0500" stop="20261229043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo Soy Tu Madre</title></programme><programme start="20261229040000 -0500" stop="20261229043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo Soy tu Madre</title></programme><programme start="20261229040000 -0600" stop="20261229060000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261229040000 -0500" stop="20261229050000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261229040000 -0500" stop="20261229050000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261229040000 -0500" stop="20261229050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20261229040000 -0500" stop="20261229043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo Soy Tu Madre</title></programme><programme start="20261229040000 -0500" stop="20261229043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo Soy tu Madre</title></programme><programme start="20261229040000 -0600" stop="20261229060000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Espejo público</title>
     <desc lang="es">Susanna Griso se destaca cómo una de las mejores presentadoras de informativos y noticias en España. Ella presenta la renovación del magacín (magazine) semanal en el cual se desarrollan temas tales cómo actualidad de la sociedad, salud y nutrición con entrevistas y reportajes.</desc>
     <date>1996</date>
@@ -19243,7 +19243,7 @@
       <value>9.0</value>
     </star-rating>
   </programme>
-  <programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Educa TV</title></programme><programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261229050000 -0500" stop="20261229054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20261229050000 -0500" stop="20261229053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229050000 -0500" stop="20261229053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229050000 -0600" stop="20261229052000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
+  <programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Educa TV</title></programme><programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo al amanecer</title></programme><programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261229050000 -0500" stop="20261229054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20261229050000 -0500" stop="20261229053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229050000 -0500" stop="20261229053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229050000 -0600" stop="20261229052000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
     <title lang="es">¿Quién da má$?</title>
     <sub-title lang="es">Lo mejor de lo peor</sub-title>
   </programme>
@@ -19923,7 +19923,7 @@
     <title lang="es">El Peregrino</title>
     <sub-title lang="es">Taiwan bajo la amenaza del dragón</sub-title>
   </programme>
-  <programme start="20261229060000 -0500" stop="20261229070000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261229060000 -0500" stop="20261229063000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Visión Futuro DW</title></programme><programme start="20261229060000 -0500" stop="20261229070000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo al amanecer</title></programme><programme start="20261229060000 -0500" stop="20261229070000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
+  <programme start="20261229060000 -0500" stop="20261229070000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261229060000 -0500" stop="20261229063000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Visión Futuro DW</title></programme><programme start="20261229060000 -0500" stop="20261229063000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Contacto Directo</title></programme><programme start="20261229060000 -0500" stop="20261229070000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
     <title lang="es">Infomerciales</title>
   </programme>
   <programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="Canal.AXN.(Ecuador).ec">
@@ -20327,7 +20327,7 @@
     <title lang="es">Super Wish</title>
     <sub-title lang="es">Escondite mágico</sub-title>
   </programme>
-  <programme start="20261229063000 -0500" stop="20261229070000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Un Café con JJ</title></programme><programme start="20261229063000 -0600" stop="20261229070000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229063000 -0500" stop="20261229070000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Un Café con JJ</title></programme><programme start="20261229063000 -0500" stop="20261229083000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261229063000 -0600" stop="20261229070000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261229063000 -0600" stop="20261229070000 -0600" channel="Canal.Claro.TV.ec">
@@ -20583,7 +20583,7 @@
   <programme start="20261229065800 -0600" stop="20261229070400 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">La pequeña Lola visita la ciudad</title>
   </programme>
-  <programme start="20261229070000 -0500" stop="20261229080000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261229070000 -0500" stop="20261229083000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Noticias 7 Matinal</title></programme><programme start="20261229070000 -0500" stop="20261229073000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Contacto Directo</title></programme><programme start="20261229070000 -0500" stop="20261229080000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229070000 -0500" stop="20261229080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20261229070000 -0500" stop="20261229073000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Nacional</title></programme><programme start="20261229070000 -0500" stop="20261229073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Edición Nacional</title></programme><programme start="20261229070000 -0600" stop="20261229080000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
+  <programme start="20261229070000 -0500" stop="20261229080000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261229070000 -0500" stop="20261229083000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Noticias 7 Matinal</title></programme><programme start="20261229070000 -0500" stop="20261229080000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229070000 -0500" stop="20261229080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20261229070000 -0500" stop="20261229073000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Nacional</title></programme><programme start="20261229070000 -0500" stop="20261229073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Edición Nacional</title></programme><programme start="20261229070000 -0600" stop="20261229080000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
     <title lang="es">Infomerciales</title>
   </programme>
   <programme start="20261229070000 -0600" stop="20261229080000 -0600" channel="Canal.AXN.(Ecuador).ec">
@@ -20874,7 +20874,7 @@
     <title lang="es">4 Esposas, 1 marido</title>
     <sub-title lang="es">Todo sobre las berenjenas</sub-title>
   </programme>
-  <programme start="20261229073000 -0500" stop="20261229093000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261229073000 -0500" stop="20261229083000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261229073000 -0500" stop="20261229080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261229073000 -0600" stop="20261229080000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229073000 -0500" stop="20261229083000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261229073000 -0500" stop="20261229080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261229073000 -0600" stop="20261229080000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Scams &amp; Scandals</title>
     <sub-title lang="es">Sunshine and Secrets The Hidden Side of IVF</sub-title>
   </programme>
@@ -21585,7 +21585,7 @@
     <sub-title lang="es">El percance marciano</sub-title>
     <episode-num system="onscreen">S1 E18</episode-num>
   </programme>
-  <programme start="20261229083000 -0500" stop="20261229093000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Esto es ecuador</title></programme><programme start="20261229083000 -0500" stop="20261229093000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas</title></programme><programme start="20261229083000 -0600" stop="20261229090000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229083000 -0500" stop="20261229093000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Esto es ecuador</title></programme><programme start="20261229083000 -0500" stop="20261229120000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261229083000 -0500" stop="20261229093000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas</title></programme><programme start="20261229083000 -0600" stop="20261229090000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Review</title>
     <sub-title lang="es">The Biggest Stories</sub-title>
   </programme>
@@ -22277,7 +22277,7 @@
       <value>9.0</value>
     </star-rating>
   </programme>
-  <programme start="20261229093000 -0500" stop="20261229100000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Plim Plim un heroe de corazón</title></programme><programme start="20261229093000 -0500" stop="20261229130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261229093000 -0500" stop="20261229110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20261229093000 -0500" stop="20261229120000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">esTAmañana</title></programme><programme start="20261229093000 -0500" stop="20261229120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20261229093000 -0600" stop="20261229100000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229093000 -0500" stop="20261229100000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Plim Plim un heroe de corazón</title></programme><programme start="20261229093000 -0500" stop="20261229110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20261229093000 -0500" stop="20261229120000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">esTAmañana</title></programme><programme start="20261229093000 -0500" stop="20261229120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20261229093000 -0600" stop="20261229100000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">The President's Path</title>
     <sub-title lang="es">Trump's 2026, Ups and Downs - Part 1</sub-title>
   </programme>
@@ -23767,7 +23767,7 @@
     <sub-title lang="es">Rhino con tentáculos; Problema con la calabaza</sub-title>
     <episode-num system="onscreen">S1 E22</episode-num>
   </programme>
-  <programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">México opina</title><desc lang="es">Presenta las encuestas y sondeos del pulso de la nación tomados de CNNMéxico.com y pone a los televidentes en medio del debate. Cada semana, Mario González invita a expertos para discutir los temas que generan el mayor interés en el sitio.</desc></programme><programme start="20261229120000 -0500" stop="20261229120300 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Micro Informativo</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="NTN24.co"><title lang="es">El informativo 1</title><desc lang="es">Un programa que aborda los hechos más destacados respecto del acontecer nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261229120000 -0600" stop="20261229123000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">México opina</title><desc lang="es">Presenta las encuestas y sondeos del pulso de la nación tomados de CNNMéxico.com y pone a los televidentes en medio del debate. Cada semana, Mario González invita a expertos para discutir los temas que generan el mayor interés en el sitio.</desc></programme><programme start="20261229120000 -0500" stop="20261229120300 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Micro Informativo</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="NTN24.co"><title lang="es">El informativo 1</title><desc lang="es">Un programa que aborda los hechos más destacados respecto del acontecer nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261229120000 -0500" stop="20261229130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261229120000 -0600" stop="20261229123000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261229120000 -0600" stop="20261229123000 -0600" channel="Canal.CNN.Chile.ec">
@@ -24470,7 +24470,7 @@
   <programme start="20261229125800 -0600" stop="20261229130000 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Canciones &amp; rimas</title>
   </programme>
-  <programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="NTN24.co"><title lang="es">Lo mejor - La noche</title><desc lang="es">El segmento investigativo de opinión y debate que durante diez años ha acompañado a los televidentes de América Latina. Un equipo de periodistas analiza los acontecimientos diarios más relevantes para que el público se informe.</desc></programme><programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20261229130000 -0500" stop="20261229135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas</title></programme><programme start="20261229130000 -0500" stop="20261229135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas</title></programme><programme start="20261229130000 -0600" stop="20261229170000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229130000 -0500" stop="20261229143000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="NTN24.co"><title lang="es">Lo mejor - La noche</title><desc lang="es">El segmento investigativo de opinión y debate que durante diez años ha acompañado a los televidentes de América Latina. Un equipo de periodistas analiza los acontecimientos diarios más relevantes para que el público se informe.</desc></programme><programme start="20261229130000 -0500" stop="20261229140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20261229130000 -0500" stop="20261229135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas</title></programme><programme start="20261229130000 -0500" stop="20261229135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas</title></programme><programme start="20261229130000 -0600" stop="20261229170000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261229130000 -0600" stop="20261229135000 -0600" channel="Canal.AXN.(Ecuador).ec">
@@ -25220,7 +25220,7 @@
     <title lang="es">Mini beat power rockers</title>
     <sub-title lang="es">El darbuka mágico</sub-title>
   </programme>
-  <programme start="20261229140000 -0500" stop="20261229150000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229140000 -0500" stop="20261229153000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261229140000 -0500" stop="20261229160000 -0500" channel="NTN24.co"><title lang="es">Club de Prensa</title><desc lang="es">Junto a Juan Carlos Iragorri, desde Washington, se reúnen en la mesa los más reconocidos periodistas y corresponsales internacionales acreditados en la capital política de EE.UU para discutir sobre los eventos noticiosos más actuales.</desc></programme><programme start="20261229140000 -0500" stop="20261229150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20261229140000 -0600" stop="20261229144500 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261229140000 -0500" stop="20261229150000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229140000 -0500" stop="20261229160000 -0500" channel="NTN24.co"><title lang="es">Club de Prensa</title><desc lang="es">Junto a Juan Carlos Iragorri, desde Washington, se reúnen en la mesa los más reconocidos periodistas y corresponsales internacionales acreditados en la capital política de EE.UU para discutir sobre los eventos noticiosos más actuales.</desc></programme><programme start="20261229140000 -0500" stop="20261229150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20261229140000 -0600" stop="20261229144500 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Noticias 2</title>
   </programme>
   <programme start="20261229140000 -0600" stop="20261229143000 -0600" channel="Canal.BBC.World.News.ec">
@@ -25518,7 +25518,7 @@
   <programme start="20261229142600 -0600" stop="20261229145300 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Miraculous: Las aventuras de Ladybug</title>
   </programme>
-  <programme start="20261229143000 -0500" stop="20261229150000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Planeta Ciencia</title></programme><programme start="20261229143000 -0500" stop="20261229150000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20261229143000 -0500" stop="20261229144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20261229143000 -0600" stop="20261229150000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229143000 -0500" stop="20261229150000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Planeta Ciencia</title></programme><programme start="20261229143000 -0500" stop="20261229163000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261229143000 -0500" stop="20261229150000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20261229143000 -0500" stop="20261229144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20261229143000 -0600" stop="20261229150000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Scams &amp; Scandals</title>
     <sub-title lang="es">Sunshine and Secrets The Hidden Side of IVF</sub-title>
   </programme>
@@ -26052,7 +26052,7 @@
   <programme start="20261229152900 -0600" stop="20261229155900 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
     <title lang="es">Princesita Sofía: Magia real</title>
   </programme>
-  <programme start="20261229153000 -0500" stop="20261229173000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261229153000 -0500" stop="20261229160000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Bob Esponja</title></programme><programme start="20261229153000 -0600" stop="20261229162000 -0600" channel="Canal.AXN.(Ecuador).ec">
+  <programme start="20261229153000 -0500" stop="20261229160000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Bob Esponja</title></programme><programme start="20261229153000 -0600" stop="20261229162000 -0600" channel="Canal.AXN.(Ecuador).ec">
     <title lang="es">Maratón Criminal Minds</title>
     <sub-title lang="es">Risky Business</sub-title>
   </programme>
@@ -26610,7 +26610,7 @@
     <title lang="es">Peppa Pig</title>
     <sub-title lang="es">La fiesta de piratas / Un señor llega a la ciudad / Paseo en tren / Las gallinas de la abuela</sub-title>
   </programme>
-  <programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Visión Futuro DW</title></programme><programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Los Simpson</title></programme><programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229163000 -0600" stop="20261229170000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Visión Futuro DW</title></programme><programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Los Simpson</title></programme><programme start="20261229163000 -0500" stop="20261229170000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229163000 -0600" stop="20261229170000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">On the Front Line</title>
     <sub-title lang="es">Exposed The High Street Crime Crisis</sub-title>
   </programme>
@@ -26809,7 +26809,7 @@
     <sub-title lang="es">El show; Cangrecosquillas; Escape</sub-title>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Doctor 7</title></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20261229170000 -0500" stop="20261229173000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261229170000 -0600" stop="20261229210000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Doctor 7</title></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20261229170000 -0500" stop="20261229173000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261229170000 -0500" stop="20261229180000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261229170000 -0600" stop="20261229210000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261229170000 -0600" stop="20261229174800 -0600" channel="Canal.Animal.Planet.(Ecuador).ec">
@@ -27115,7 +27115,7 @@
     <sub-title lang="es">Mickey's Mail Mix-Up</sub-title>
     <episode-num system="onscreen">S1 E10</episode-num>
   </programme>
-  <programme start="20261229173000 -0500" stop="20261229180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20261229173000 -0500" stop="20261229180000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261229173000 -0600" stop="20261229183000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261229173000 -0500" stop="20261229180000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261229173000 -0600" stop="20261229183000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Un programa de concursos presentado por Jorge Fernández donde tres concursantes deben de adivinar las letras que forman una palabra o frase con la ayuda de una ruleta que tiene 24 opciones diferentes en donde el participante puede decir la palabra o frase que él cree que es o si no seguir rodando la ruleta siempre y cuanto le dé opción de seguir ya sea comprando una letra o adivinado directamente la palabra o frase.Además a diario los concursantes tendrán la opción de ganar un automóvil al cual uno de los tres concursantes podrá optar por ese juego.</desc>
     <credits>
@@ -27326,7 +27326,7 @@
     <sub-title lang="es">Los supergatitos y la múltiples Bitsies; Los supergatitos y el volador frenético</sub-title>
     <episode-num system="onscreen">S1 E21</episode-num>
   </programme>
-  <programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">La Cocina del Chef Bigote</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="TVC.ec"><title lang="es">Mi Verdad Oculta</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Papás por Siempre</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Papás Por Siempre</title></programme><programme start="20261229180000 -0600" stop="20261229185000 -0600" channel="Canal.AXN.(Ecuador).ec">
+  <programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">La Cocina del Chef Bigote</title></programme><programme start="20261229180000 -0500" stop="20261229200000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="TVC.ec"><title lang="es">Mi Verdad Oculta</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Papás por Siempre</title></programme><programme start="20261229180000 -0500" stop="20261229190000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Papás Por Siempre</title></programme><programme start="20261229180000 -0600" stop="20261229185000 -0600" channel="Canal.AXN.(Ecuador).ec">
     <title lang="es">Maratón Criminal Minds</title>
     <sub-title lang="es">Mosley Lane</sub-title>
   </programme>
@@ -28078,7 +28078,7 @@
       <value>5.0</value>
     </star-rating>
   </programme>
-  <programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Noticias 7 Estelar</title></programme><programme start="20261229190000 -0500" stop="20261229210000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="TVC.ec"><title lang="es">Guardian de mi Vida</title></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261229190000 -0600" stop="20261229193000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Noticias 7 Estelar</title></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="TVC.ec"><title lang="es">Guardian de mi Vida</title></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261229190000 -0600" stop="20261229193000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261229190000 -0600" stop="20261229200000 -0600" channel="Canal.CNN.Chile.ec">
@@ -28639,7 +28639,7 @@
       <value>7.0</value>
     </star-rating>
   </programme>
-  <programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Ficción Latina</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261229200000 -0500" stop="20261229220000 -0500" channel="TVC.ec"><title lang="es">Rosa de Guadalupe</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261229200000 -0600" stop="20261229203000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Ficción Latina</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Ojitos hechiceros</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261229200000 -0500" stop="20261229220000 -0500" channel="TVC.ec"><title lang="es">Rosa de Guadalupe</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261229200000 -0500" stop="20261229210000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261229200000 -0600" stop="20261229203000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Newsday</title>
   </programme>
   <programme start="20261229200000 -0600" stop="20261229200400 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
@@ -29275,7 +29275,7 @@
       <value>6.0</value>
     </star-rating>
   </programme>
-  <programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Fanático</title></programme><programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Ojitos hechiceros</title></programme><programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261229210000 -0500" stop="20261229223000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Nuevo Rico, Nuevo Pobre</title></programme><programme start="20261229210000 -0500" stop="20261229223000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Escape perfecto</title></programme><programme start="20261229210000 -0600" stop="20261230010000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Fanático</title></programme><programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261229210000 -0500" stop="20261229223000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Nuevo Rico, Nuevo Pobre</title></programme><programme start="20261229210000 -0500" stop="20261229223000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Escape perfecto</title></programme><programme start="20261229210000 -0600" stop="20261230010000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261229210000 -0600" stop="20261229214800 -0600" channel="Canal.Animal.Planet.(Ecuador).ec">
@@ -29907,7 +29907,7 @@
   <programme start="20261229215700 -0600" stop="20261229220100 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Cierra tus ojos</title>
   </programme>
-  <programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261229220000 -0500" stop="20261229223000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Un Café con JJ</title></programme><programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias</title></programme><programme start="20261229220000 -0600" stop="20261229223000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261229220000 -0500" stop="20261229223000 -0500" channel="Canal.Ecuador.TV.ec"><title lang="es">Un Café con JJ</title></programme><programme start="20261229220000 -0500" stop="20261230003000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias</title></programme><programme start="20261229220000 -0600" stop="20261229223000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Newsday</title>
   </programme>
   <programme start="20261229220000 -0600" stop="20261229223000 -0600" channel="Canal.Caracol.Internacional.ec">
@@ -30442,7 +30442,7 @@
     <title lang="es">Mini beat power rockers</title>
     <sub-title lang="es">Los instrumentos sorpresa</sub-title>
   </programme>
-  <programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261229230000 -0500" stop="20261230013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="TVC.ec"><title lang="es">Laura</title></programme><programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Días Para Enamorarnos</title></programme><programme start="20261229230000 -0600" stop="20261229235000 -0600" channel="Canal.AXN.(Ecuador).ec">
+  <programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="TVC.ec"><title lang="es">Laura</title></programme><programme start="20261229230000 -0500" stop="20261230000000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Días Para Enamorarnos</title></programme><programme start="20261229230000 -0600" stop="20261229235000 -0600" channel="Canal.AXN.(Ecuador).ec">
     <title lang="es">Maratón Criminal Minds</title>
     <sub-title lang="es">The Internet Is Forever</sub-title>
   </programme>
@@ -31477,7 +31477,7 @@
     <title lang="es">The amazing race</title>
     <sub-title lang="es">We're Back</sub-title>
   </programme>
-  <programme start="20261230003000 -0600" stop="20261230010000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230003000 -0500" stop="20261230013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261230003000 -0600" stop="20261230010000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Talking Movies</title>
     <sub-title lang="es">Tom Brook's 50 Years with the BBC</sub-title>
   </programme>
@@ -32225,7 +32225,7 @@
   <programme start="20261230012800 -0600" stop="20261230013100 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Cierra tus ojos</title>
   </programme>
-  <programme start="20261230013000 -0500" stop="20261230023000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261230013000 -0500" stop="20261230024500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Segunda Emisión (RP)</title></programme><programme start="20261230013000 -0500" stop="20261230024500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 2da Emisión</title></programme><programme start="20261230013000 -0600" stop="20261230022000 -0600" channel="Canal.AXN.(Ecuador).ec">
+  <programme start="20261230013000 -0500" stop="20261230020000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261230013000 -0500" stop="20261230024500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Segunda Emisión (RP)</title></programme><programme start="20261230013000 -0500" stop="20261230024500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 2da Emisión</title></programme><programme start="20261230013000 -0600" stop="20261230022000 -0600" channel="Canal.AXN.(Ecuador).ec">
     <title lang="es">Maratón Criminal Minds</title>
     <sub-title lang="es">Haunted</sub-title>
   </programme>
@@ -32550,7 +32550,7 @@
   <programme start="20261230015800 -0600" stop="20261230040000 -0600" channel="Canal.FX.(Ecuador).ec">
     <title lang="es">Sin rodeos</title>
   </programme>
-  <programme start="20261230020000 -0500" stop="20261230030000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261230020000 -0500" stop="20261230030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20261230020000 -0600" stop="20261230023000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230020000 -0500" stop="20261230030000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261230020000 -0500" stop="20261230030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261230020000 -0500" stop="20261230030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20261230020000 -0600" stop="20261230023000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261230020000 -0600" stop="20261230023000 -0600" channel="Canal.Caracol.Internacional.ec">
@@ -32826,7 +32826,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261230023000 -0500" stop="20261230030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261230023000 -0600" stop="20261230030000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230023000 -0600" stop="20261230030000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Review</title>
     <sub-title lang="es">We Remember</sub-title>
   </programme>
@@ -33105,7 +33105,7 @@
   <programme start="20261230025700 -0600" stop="20261230030000 -0600" channel="Canal.TCM.(Ecuador).ec">
     <title lang="es">TNT Buzz</title>
   </programme>
-  <programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="TVC.ec"><title lang="es">Gran Hotel</title></programme><programme start="20261230030000 -0500" stop="20261230031500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas 24 Horas (RP)</title></programme><programme start="20261230030000 -0500" stop="20261230031500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas (RP)</title></programme><programme start="20261230030000 -0600" stop="20261230050000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261230030000 -0500" stop="20261230050000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230030000 -0500" stop="20261230040000 -0500" channel="TVC.ec"><title lang="es">Gran Hotel</title></programme><programme start="20261230030000 -0500" stop="20261230031500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas 24 Horas (RP)</title></programme><programme start="20261230030000 -0500" stop="20261230031500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas (RP)</title></programme><programme start="20261230030000 -0600" stop="20261230050000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Espejo público</title>
     <desc lang="es">Susanna Griso se destaca cómo una de las mejores presentadoras de informativos y noticias en España. Ella presenta la renovación del magacín (magazine) semanal en el cual se desarrollan temas tales cómo actualidad de la sociedad, salud y nutrición con entrevistas y reportajes.</desc>
     <date>1996</date>
@@ -33736,7 +33736,7 @@
   <programme start="20261230035800 -0600" stop="20261230040300 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Bienvenidos a la isla</title>
   </programme>
-  <programme start="20261230040000 -0500" stop="20261230050000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261230040000 -0500" stop="20261230060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261230040000 -0500" stop="20261230050000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261230040000 -0500" stop="20261230050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20261230040000 -0500" stop="20261230043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo Soy Tu Madre</title></programme><programme start="20261230040000 -0500" stop="20261230043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo Soy Tu Madre</title></programme><programme start="20261230040000 -0600" stop="20261230043000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230040000 -0500" stop="20261230050000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261230040000 -0500" stop="20261230050000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261230040000 -0500" stop="20261230050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20261230040000 -0500" stop="20261230043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo Soy Tu Madre</title></programme><programme start="20261230040000 -0500" stop="20261230043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo Soy Tu Madre</title></programme><programme start="20261230040000 -0600" stop="20261230043000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261230040000 -0600" stop="20261230050000 -0600" channel="Canal.CNN.Chile.ec">
@@ -34392,7 +34392,7 @@
     <sub-title lang="es">Helado; Mal humor; Dos niñeros</sub-title>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261230050000 -0500" stop="20261230060000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261230050000 -0500" stop="20261230060000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261230050000 -0500" stop="20261230054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20261230050000 -0500" stop="20261230053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261230050000 -0500" stop="20261230053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261230050000 -0600" stop="20261230052000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
+  <programme start="20261230050000 -0500" stop="20261230060000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261230050000 -0500" stop="20261230060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo al amanecer</title></programme><programme start="20261230050000 -0500" stop="20261230060000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261230050000 -0500" stop="20261230054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20261230050000 -0500" stop="20261230053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261230050000 -0500" stop="20261230053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261230050000 -0600" stop="20261230052000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
     <title lang="es">¿Quién da má$?</title>
     <sub-title lang="es">Hora de Meditar</sub-title>
   </programme>
@@ -35083,7 +35083,7 @@
   <programme start="20261230055900 -0600" stop="20261230062600 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Kiff</title>
   </programme>
-  <programme start="20261230060000 -0500" stop="20261230070000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261230060000 -0500" stop="20261230070000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo al amanecer</title></programme><programme start="20261230060000 -0500" stop="20261230070000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
+  <programme start="20261230060000 -0500" stop="20261230070000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261230060000 -0500" stop="20261230063000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Contacto Directo</title></programme><programme start="20261230060000 -0500" stop="20261230070000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
     <title lang="es">Infomerciales</title>
   </programme>
   <programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="Canal.AXN.(Ecuador).ec">
@@ -35445,7 +35445,7 @@
   <programme start="20261230062900 -0600" stop="20261230063100 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Canciones &amp; rimas</title>
   </programme>
-  <programme start="20261230063000 -0600" stop="20261230070000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230063000 -0500" stop="20261230083000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261230063000 -0600" stop="20261230070000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261230063000 -0600" stop="20261230070000 -0600" channel="Canal.Claro.TV.ec">
@@ -35684,7 +35684,7 @@
   <programme start="20261230065900 -0600" stop="20261230072900 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Miraculous: Las aventuras de Ladybug</title>
   </programme>
-  <programme start="20261230070000 -0500" stop="20261230080000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261230070000 -0500" stop="20261230073000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Contacto Directo</title></programme><programme start="20261230070000 -0500" stop="20261230080000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230070000 -0500" stop="20261230080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20261230070000 -0500" stop="20261230073000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Matinal</title></programme><programme start="20261230070000 -0500" stop="20261230073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Matinal</title></programme><programme start="20261230070000 -0600" stop="20261230080000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
+  <programme start="20261230070000 -0500" stop="20261230080000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261230070000 -0500" stop="20261230080000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230070000 -0500" stop="20261230080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20261230070000 -0500" stop="20261230073000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Matinal</title></programme><programme start="20261230070000 -0500" stop="20261230073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Matinal</title></programme><programme start="20261230070000 -0600" stop="20261230080000 -0600" channel="Canal.A&amp;E.(Ecuador).ec">
     <title lang="es">Infomerciales</title>
   </programme>
   <programme start="20261230070000 -0600" stop="20261230080000 -0600" channel="Canal.AXN.(Ecuador).ec">
@@ -35987,7 +35987,7 @@
   <programme start="20261230072900 -0600" stop="20261230090600 -0600" channel="Canal.History.2.(Ecuador).ec">
     <title lang="es">El Arte de la guerra</title>
   </programme>
-  <programme start="20261230073000 -0500" stop="20261230093000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261230073000 -0500" stop="20261230080000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261230073000 -0500" stop="20261230080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261230073000 -0600" stop="20261230080000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230073000 -0500" stop="20261230080000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261230073000 -0500" stop="20261230080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261230073000 -0600" stop="20261230080000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">On the Front Line</title>
     <sub-title lang="es">Exposed The High Street Crime Crisis</sub-title>
   </programme>
@@ -36655,7 +36655,7 @@
       <value>9.0</value>
     </star-rating>
   </programme>
-  <programme start="20261230083000 -0600" stop="20261230090000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230083000 -0500" stop="20261230120000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261230083000 -0600" stop="20261230090000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Review</title>
     <sub-title lang="es">The Royal Year</sub-title>
   </programme>
@@ -37356,7 +37356,7 @@
       <value>5.0</value>
     </star-rating>
   </programme>
-  <programme start="20261230093000 -0500" stop="20261230130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261230093000 -0500" stop="20261230110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20261230093000 -0500" stop="20261230120000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">esTAmañana</title></programme><programme start="20261230093000 -0500" stop="20261230120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230093000 -0500" stop="20261230110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20261230093000 -0500" stop="20261230120000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">esTAmañana</title></programme><programme start="20261230093000 -0500" stop="20261230120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Review</title>
     <sub-title lang="es">The Biggest Stories</sub-title>
   </programme>
@@ -38831,7 +38831,7 @@
   <programme start="20261230115800 -0600" stop="20261230122900 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Moon Girl y Devil, el dinosaurio</title>
   </programme>
-  <programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Oppenheimer presenta</title><desc lang="es">Todas las historias tienen dos lados, algunas veces más. Oppenheimer los presenta todos en este espacio de análisis inteligente sobre los temas más relevantes de la actualidad política, económica y social.</desc></programme><programme start="20261230120000 -0500" stop="20261230140000 -0500" channel="NTN24.co"><title lang="es">El informativo 1</title><desc lang="es">Un programa que aborda los hechos más destacados respecto del acontecer nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por amar sin ley</title></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Oppenheimer presenta</title><desc lang="es">Todas las historias tienen dos lados, algunas veces más. Oppenheimer los presenta todos en este espacio de análisis inteligente sobre los temas más relevantes de la actualidad política, económica y social.</desc></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261230120000 -0500" stop="20261230140000 -0500" channel="NTN24.co"><title lang="es">El informativo 1</title><desc lang="es">Un programa que aborda los hechos más destacados respecto del acontecer nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por amar sin ley</title></programme><programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">BBC News</title>
   </programme>
   <programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Canal.CNN.Chile.ec">
@@ -39543,7 +39543,7 @@
   <programme start="20261230125900 -0600" stop="20261230130100 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Canciones &amp; rimas</title>
   </programme>
-  <programme start="20261230130000 -0500" stop="20261230140000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230130000 -0500" stop="20261230140000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261230130000 -0500" stop="20261230140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20261230130000 -0500" stop="20261230135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261230130000 -0500" stop="20261230135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261230130000 -0600" stop="20261230170000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261230130000 -0500" stop="20261230140000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230130000 -0500" stop="20261230143000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261230130000 -0500" stop="20261230140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20261230130000 -0500" stop="20261230135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261230130000 -0500" stop="20261230135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261230130000 -0600" stop="20261230170000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261230130000 -0600" stop="20261230135000 -0600" channel="Canal.AXN.(Ecuador).ec">
@@ -40251,7 +40251,7 @@
     <title lang="es">Mini beat power rockers</title>
     <sub-title lang="es">El secreto de la Gran Niñera Superiora</sub-title>
   </programme>
-  <programme start="20261230140000 -0500" stop="20261230150000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230140000 -0500" stop="20261230153000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261230140000 -0500" stop="20261230160000 -0500" channel="NTN24.co"><title lang="es">Club de Prensa</title><desc lang="es">Junto a Juan Carlos Iragorri, desde Washington, se reúnen en la mesa los más reconocidos periodistas y corresponsales internacionales acreditados en la capital política de EE.UU para discutir sobre los eventos noticiosos más actuales.</desc></programme><programme start="20261230140000 -0500" stop="20261230150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20261230140000 -0600" stop="20261230144500 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261230140000 -0500" stop="20261230150000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">La redacción</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230140000 -0500" stop="20261230160000 -0500" channel="NTN24.co"><title lang="es">Club de Prensa</title><desc lang="es">Junto a Juan Carlos Iragorri, desde Washington, se reúnen en la mesa los más reconocidos periodistas y corresponsales internacionales acreditados en la capital política de EE.UU para discutir sobre los eventos noticiosos más actuales.</desc></programme><programme start="20261230140000 -0500" stop="20261230150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20261230140000 -0600" stop="20261230144500 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Noticias 2</title>
   </programme>
   <programme start="20261230140000 -0600" stop="20261230143000 -0600" channel="Canal.BBC.World.News.ec">
@@ -40494,7 +40494,7 @@
   <programme start="20261230142900 -0600" stop="20261230171100 -0600" channel="Canal.TNT.(Ecuador).ec">
     <title lang="es">El mundo perdido Jurassic Park</title>
   </programme>
-  <programme start="20261230143000 -0500" stop="20261230144500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20261230143000 -0500" stop="20261230144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20261230143000 -0600" stop="20261230150000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230143000 -0500" stop="20261230163000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261230143000 -0500" stop="20261230144500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20261230143000 -0500" stop="20261230144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20261230143000 -0600" stop="20261230150000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">On the Front Line</title>
     <sub-title lang="es">Exposed The High Street Crime Crisis</sub-title>
   </programme>
@@ -40974,7 +40974,7 @@
   <programme start="20261230152900 -0600" stop="20261230160000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
     <title lang="es">Princesita Sofía: Magia real</title>
   </programme>
-  <programme start="20261230153000 -0500" stop="20261230173000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261230153000 -0600" stop="20261230162000 -0600" channel="Canal.AXN.(Ecuador).ec">
+  <programme start="20261230153000 -0600" stop="20261230162000 -0600" channel="Canal.AXN.(Ecuador).ec">
     <title lang="es">Maratón Criminal Minds</title>
     <sub-title lang="es">El decimotercer escalón</sub-title>
   </programme>
@@ -41502,7 +41502,7 @@
     <title lang="es">Peppa Pig</title>
     <sub-title lang="es">Pedro tiene tos / Richard viene a jugar / El camión de bomberos / Paseo en tren</sub-title>
   </programme>
-  <programme start="20261230163000 -0600" stop="20261230170000 -0600" channel="Canal.BBC.World.News.ec">
+  <programme start="20261230163000 -0500" stop="20261230170000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20261230163000 -0600" stop="20261230170000 -0600" channel="Canal.BBC.World.News.ec">
     <title lang="es">Scams &amp; Scandals</title>
     <sub-title lang="es">The Immigration Fraudsters</sub-title>
   </programme>
@@ -41758,7 +41758,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261230170000 -0500" stop="20261230180000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261230170000 -0500" stop="20261230180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20261230170000 -0600" stop="20261230210000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261230170000 -0500" stop="20261230180000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261230170000 -0500" stop="20261230180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261230170000 -0500" stop="20261230180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20261230170000 -0600" stop="20261230210000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261230170000 -0600" stop="20261230174800 -0600" channel="Canal.Animal.Planet.(Ecuador).ec">
@@ -42012,7 +42012,7 @@
     <title lang="es">LEGO DREAMZzz</title>
     <sub-title lang="es">Dulces sueños</sub-title>
   </programme>
-  <programme start="20261230173000 -0500" stop="20261230180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20261230173000 -0600" stop="20261230183000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261230173000 -0600" stop="20261230183000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Un programa de concursos presentado por Jorge Fernández donde tres concursantes deben de adivinar las letras que forman una palabra o frase con la ayuda de una ruleta que tiene 24 opciones diferentes en donde el participante puede decir la palabra o frase que él cree que es o si no seguir rodando la ruleta siempre y cuanto le dé opción de seguir ya sea comprando una letra o adivinado directamente la palabra o frase.Además a diario los concursantes tendrán la opción de ganar un automóvil al cual uno de los tres concursantes podrá optar por ese juego.</desc>
     <credits>
@@ -42243,7 +42243,7 @@
   <programme start="20261230175700 -0600" stop="20261230180100 -0600" channel="Canal.Baby.TV.(Latinoamérica).ec">
     <title lang="es">Cierra tus ojos</title>
   </programme>
-  <programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="TVC.ec"><title lang="es">Mi Verdad Oculta</title></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Papás por Conveniencia</title></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Papás por Siempre</title></programme><programme start="20261230180000 -0600" stop="20261230190000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261230180000 -0500" stop="20261230200000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="TVC.ec"><title lang="es">Mi Verdad Oculta</title></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Papás por Conveniencia</title></programme><programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Papás por Siempre</title></programme><programme start="20261230180000 -0600" stop="20261230190000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">Noticias Caracol: Edición central</title>
   </programme>
   <programme start="20261230180000 -0600" stop="20261230183000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -42758,7 +42758,7 @@
   <programme start="20261230185700 -0600" stop="20261230192600 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">¡Buena suerte Charlie!</title>
   </programme>
-  <programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261230190000 -0500" stop="20261230210000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="TVC.ec"><title lang="es">Guardian de mi Vida</title></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261230190000 -0600" stop="20261230200000 -0600" channel="Canal.CNN.Chile.ec">
+  <programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Directo USA</title><desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="TVC.ec"><title lang="es">Guardian de mi Vida</title></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261230190000 -0500" stop="20261230200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261230190000 -0600" stop="20261230200000 -0600" channel="Canal.CNN.Chile.ec">
     <title lang="es">Conexión global</title>
   </programme>
   <programme start="20261230190000 -0600" stop="20261230200000 -0600" channel="Canal.Caracol.Internacional.ec">
@@ -43118,7 +43118,7 @@
   <programme start="20261230195600 -0600" stop="20261230202300 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Acampados</title>
   </programme>
-  <programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261230200000 -0500" stop="20261230220000 -0500" channel="TVC.ec"><title lang="es">Rosa de Guadalupe</title></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261230200000 -0600" stop="20261230203000 -0600" channel="Canal.CNN.Chile.ec">
+  <programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">CNN Negocios con Gabi Frias</title><desc lang="es">Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano.</desc></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Ojitos hechiceros</title></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="NTN24.co"><title lang="es">El informativo USA</title><desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc></programme><programme start="20261230200000 -0500" stop="20261230220000 -0500" channel="TVC.ec"><title lang="es">Rosa de Guadalupe</title></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Estelar</title></programme><programme start="20261230200000 -0600" stop="20261230203000 -0600" channel="Canal.CNN.Chile.ec">
     <title lang="es">Última mirada</title>
   </programme>
   <programme start="20261230200000 -0600" stop="20261230210000 -0600" channel="Canal.Caracol.Internacional.ec">
@@ -43510,7 +43510,7 @@
     <sub-title lang="es">Todo lo que puedas comer</sub-title>
     <episode-num system="onscreen">S1 E9</episode-num>
   </programme>
-  <programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Ojitos hechiceros</title></programme><programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261230210000 -0500" stop="20261230223000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Escape Perfecto</title></programme><programme start="20261230210000 -0500" stop="20261230223000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Escape Perfecto</title></programme><programme start="20261230210000 -0600" stop="20261231010000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Conclusiones</title><desc lang="es">Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada.</desc></programme><programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="NTN24.co"><title lang="es">El punto clave de la noticia</title><desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc></programme><programme start="20261230210000 -0500" stop="20261230223000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Escape Perfecto</title></programme><programme start="20261230210000 -0500" stop="20261230223000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Escape Perfecto</title></programme><programme start="20261230210000 -0600" stop="20261231010000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261230210000 -0600" stop="20261230214500 -0600" channel="Canal.CNN.Chile.ec">
@@ -43909,7 +43909,7 @@
     <sub-title lang="es">Mini</sub-title>
     <episode-num system="onscreen">S2 E1</episode-num>
   </programme>
-  <programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los hackers de la farándula</title></programme><programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias</title></programme><programme start="20261230220000 -0600" stop="20261230223000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Deportes CNN</title><desc lang="es">Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.</desc></programme><programme start="20261230220000 -0500" stop="20261231003000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="NTN24.co"><title lang="es">El informativo 2</title><desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc></programme><programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias</title></programme><programme start="20261230220000 -0600" stop="20261230223000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">El Diario de Diana</title>
   </programme>
   <programme start="20261230220000 -0600" stop="20261230230000 -0600" channel="Canal.ESNE.TV.ec">
@@ -44212,7 +44212,7 @@
   <programme start="20261230225500 -0600" stop="20261230234700 -0600" channel="Canal.TNT.Novelas.(Ecuador).ec">
     <title lang="es">Olvídame si puedes</title>
   </programme>
-  <programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261230230000 -0500" stop="20261231013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="TVC.ec"><title lang="es">Laura</title></programme><programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Días para Enamorarnos</title></programme><programme start="20261230230000 -0600" stop="20261231010000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="Canal.CNN.en.Español.ec"><title lang="es">Perspectivas de México</title><desc lang="es">Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos.</desc></programme><programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="NTN24.co"><title lang="es">La noche</title><desc lang="es">"La Noche" es uno de los programas periodisticos y de opinion más reconocidos del país, transmitido por el Canal RCN, donde se tratan temas de interés político y actualidad de Colombia y el mundo. Por La Noche han pasado importantes personajes de la politica como el Ex presidente de Colombia; Alvaro Uribe Velez, la presidenta de Chile Michel Bachelet, el presidente de Ecuador Rafael Correa, El Ex presidente Jimmy Carter de Los Esados Unidos, entre otros. Actualmente es dirigido por Claudia Gurisatti y es presentado por Pablo Bieri.</desc></programme><programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="TVC.ec"><title lang="es">Laura</title></programme><programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Días para Enamorarnos</title></programme><programme start="20261230230000 -0600" stop="20261231010000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Noticias de la mañana</title>
   </programme>
   <programme start="20261230230000 -0600" stop="20261230234500 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -44824,7 +44824,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231003000 -0600" stop="20261231013000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261231003000 -0500" stop="20261231013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261231003000 -0600" stop="20261231013000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">Clase ejecutiva</title>
   </programme>
   <programme start="20261231003000 -0600" stop="20261231010000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -45244,7 +45244,7 @@
   <programme start="20261231012900 -0600" stop="20261231014100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Steven universe</title>
   </programme>
-  <programme start="20261231013000 -0500" stop="20261231023000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261231013000 -0500" stop="20261231021500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 2da Emisión</title></programme><programme start="20261231013000 -0600" stop="20261231020000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261231013000 -0500" stop="20261231020000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261231013000 -0500" stop="20261231021500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 2da Emisión</title></programme><programme start="20261231013000 -0600" stop="20261231020000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">Una mirada al mundo</title>
   </programme>
   <programme start="20261231013000 -0600" stop="20261231020000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -45407,7 +45407,7 @@
   <programme start="20261231015900 -0600" stop="20261231022200 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Enredados otra vez La serie</title>
   </programme>
-  <programme start="20261231020000 -0500" stop="20261231030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20261231020000 -0600" stop="20261231023000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261231020000 -0500" stop="20261231030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261231020000 -0500" stop="20261231030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20261231020000 -0600" stop="20261231023000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">La Dolce Vita</title>
   </programme>
   <programme start="20261231020000 -0600" stop="20261231023000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -45560,7 +45560,7 @@
     <title lang="es">Steven Universe: Futuro</title>
     <episode-num system="onscreen">S1 E6</episode-num>
   </programme>
-  <programme start="20261231023000 -0500" stop="20261231030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261231023000 -0600" stop="20261231030000 -0600" channel="Canal.CNN.Chile.ec">
+  <programme start="20261231023000 -0600" stop="20261231030000 -0600" channel="Canal.CNN.Chile.ec">
     <title lang="es">Última mirada</title>
   </programme>
   <programme start="20261231023000 -0600" stop="20261231033000 -0600" channel="Canal.Caracol.Internacional.ec">
@@ -45714,7 +45714,7 @@
   <programme start="20261231025600 -0600" stop="20261231030000 -0600" channel="Canal.TNT.(Ecuador).ec">
     <title lang="es">TNT Buzz</title>
   </programme>
-  <programme start="20261231030000 -0500" stop="20261231040000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261231030000 -0500" stop="20261231040000 -0500" channel="TVC.ec"><title lang="es">Gran Hotel</title></programme><programme start="20261231030000 -0500" stop="20261231031500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261231030000 -0500" stop="20261231031500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 horas (RP)</title></programme><programme start="20261231030000 -0600" stop="20261231050000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261231030000 -0500" stop="20261231050000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261231030000 -0500" stop="20261231040000 -0500" channel="TVC.ec"><title lang="es">Gran Hotel</title></programme><programme start="20261231030000 -0500" stop="20261231031500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261231030000 -0500" stop="20261231031500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 horas (RP)</title></programme><programme start="20261231030000 -0600" stop="20261231050000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Espejo público</title>
     <desc lang="es">Susanna Griso se destaca cómo una de las mejores presentadoras de informativos y noticias en España. Ella presenta la renovación del magacín (magazine) semanal en el cual se desarrollan temas tales cómo actualidad de la sociedad, salud y nutrición con entrevistas y reportajes.</desc>
     <date>1996</date>
@@ -46120,7 +46120,7 @@
       <value>7.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231040000 -0500" stop="20261231060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261231040000 -0500" stop="20261231050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20261231040000 -0500" stop="20261231043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo soy tu madre</title></programme><programme start="20261231040000 -0500" stop="20261231043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo soy tu Madre</title></programme><programme start="20261231040000 -0600" stop="20261231050000 -0600" channel="Canal.CNN.Chile.ec">
+  <programme start="20261231040000 -0500" stop="20261231050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20261231040000 -0500" stop="20261231043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo soy tu madre</title></programme><programme start="20261231040000 -0500" stop="20261231043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo soy tu Madre</title></programme><programme start="20261231040000 -0600" stop="20261231050000 -0600" channel="Canal.CNN.Chile.ec">
     <title lang="es">CNN AM</title>
   </programme>
   <programme start="20261231040000 -0600" stop="20261231041500 -0600" channel="Canal.Caracol.Internacional.ec">
@@ -46574,7 +46574,7 @@
   <programme start="20261231045500 -0600" stop="20261231070500 -0600" channel="Canal.Europa.Europa.ec">
     <title lang="es">Los caballeros</title>
   </programme>
-  <programme start="20261231050000 -0500" stop="20261231054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20261231050000 -0500" stop="20261231053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231050000 -0500" stop="20261231053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231050000 -0600" stop="20261231090000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261231050000 -0500" stop="20261231060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo al amanecer</title></programme><programme start="20261231050000 -0500" stop="20261231054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20261231050000 -0500" stop="20261231053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231050000 -0500" stop="20261231053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231050000 -0600" stop="20261231090000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261231050000 -0600" stop="20261231060000 -0600" channel="Canal.Antena.3.ec">
@@ -46999,7 +46999,7 @@
   <programme start="20261231055900 -0600" stop="20261231062900 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Kiff</title>
   </programme>
-  <programme start="20261231060000 -0500" stop="20261231070000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo al amanecer</title></programme><programme start="20261231060000 -0600" stop="20261231080000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261231060000 -0500" stop="20261231063000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Contacto Directo</title></programme><programme start="20261231060000 -0600" stop="20261231080000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Zapeando</title>
   </programme>
   <programme start="20261231060000 -0600" stop="20261231062000 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
@@ -47248,7 +47248,7 @@
   <programme start="20261231062900 -0600" stop="20261231065500 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Miraculous: Las aventuras de Ladybug</title>
   </programme>
-  <programme start="20261231063000 -0600" stop="20261231070000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231063000 -0500" stop="20261231083000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261231063000 -0600" stop="20261231070000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">En Forma</title>
   </programme>
   <programme start="20261231063000 -0600" stop="20261231070000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -47404,7 +47404,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231070000 -0500" stop="20261231073000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Contacto Directo</title></programme><programme start="20261231070000 -0500" stop="20261231080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20261231070000 -0500" stop="20261231073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Nacional I</title></programme><programme start="20261231070000 -0600" stop="20261231071500 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231070000 -0500" stop="20261231080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20261231070000 -0500" stop="20261231073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Nacional I</title></programme><programme start="20261231070000 -0600" stop="20261231071500 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">DW analiza</title>
   </programme>
   <programme start="20261231070000 -0600" stop="20261231073000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -47652,7 +47652,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231073000 -0500" stop="20261231093000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo en la comunidad</title></programme><programme start="20261231073000 -0500" stop="20261231080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261231073000 -0600" stop="20261231074100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20261231073000 -0500" stop="20261231080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20261231073000 -0600" stop="20261231074100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Escandalosos</title>
     <sub-title lang="es">Pardo ayuda</sub-title>
     <episode-num system="onscreen">S2 E21</episode-num>
@@ -48054,7 +48054,7 @@
     <sub-title lang="es">SPOTS, el perro robot</sub-title>
     <episode-num system="onscreen">S1 E20</episode-num>
   </programme>
-  <programme start="20261231083000 -0600" stop="20261231090000 -0600" channel="Canal.CNN.Chile.ec">
+  <programme start="20261231083000 -0500" stop="20261231120000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261231083000 -0600" stop="20261231090000 -0600" channel="Canal.CNN.Chile.ec">
     <title lang="es">La Entrevista en CNN Chile</title>
   </programme>
   <programme start="20261231083000 -0600" stop="20261231090000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -48549,7 +48549,7 @@
   <programme start="20261231092800 -0600" stop="20261231100000 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Miraculous: Las aventuras de Ladybug</title>
   </programme>
-  <programme start="20261231093000 -0500" stop="20261231130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261231093000 -0500" stop="20261231110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20261231093000 -0500" stop="20261231120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20261231093000 -0600" stop="20261231100000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231093000 -0500" stop="20261231110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20261231093000 -0500" stop="20261231120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20261231093000 -0600" stop="20261231100000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">¡Escápate!</title>
   </programme>
   <programme start="20261231093000 -0600" stop="20261231100000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -49312,7 +49312,7 @@
     <sub-title lang="es">Electro resplandece; Black Cat causando caos</sub-title>
     <episode-num system="onscreen">S2 E1</episode-num>
   </programme>
-  <programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261231120000 -0600" stop="20261231123000 -0600" channel="Canal.CNN.Chile.ec">
+  <programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20261231120000 -0600" stop="20261231123000 -0600" channel="Canal.CNN.Chile.ec">
     <title lang="es">Deportes CNN</title>
   </programme>
   <programme start="20261231120000 -0600" stop="20261231121100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
@@ -49705,7 +49705,7 @@
       <value>5.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231130000 -0500" stop="20261231140000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20261231130000 -0500" stop="20261231140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20261231130000 -0500" stop="20261231135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261231130000 -0500" stop="20261231135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261231130000 -0600" stop="20261231170000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261231130000 -0500" stop="20261231140000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20261231130000 -0500" stop="20261231140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20261231130000 -0500" stop="20261231135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261231130000 -0500" stop="20261231135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20261231130000 -0600" stop="20261231170000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261231130000 -0600" stop="20261231140000 -0600" channel="Canal.CNN.Chile.ec">
@@ -50247,7 +50247,7 @@
       <value>7.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231140000 -0500" stop="20261231150000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20261231140000 -0500" stop="20261231150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20261231140000 -0600" stop="20261231144500 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261231140000 -0500" stop="20261231143000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20261231140000 -0500" stop="20261231150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20261231140000 -0600" stop="20261231144500 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Noticias 2</title>
   </programme>
   <programme start="20261231140000 -0600" stop="20261231161500 -0600" channel="Canal.CNN.Chile.ec">
@@ -50422,7 +50422,7 @@
   <programme start="20261231142900 -0600" stop="20261231143300 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Miraculous Las aventuras chibi de Ladybug</title>
   </programme>
-  <programme start="20261231143000 -0500" stop="20261231144500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20261231143000 -0500" stop="20261231144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20261231143000 -0600" stop="20261231150000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231143000 -0500" stop="20261231153000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Secretos</title></programme><programme start="20261231143000 -0500" stop="20261231144500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20261231143000 -0500" stop="20261231144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20261231143000 -0600" stop="20261231150000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Economía</title>
   </programme>
   <programme start="20261231143000 -0600" stop="20261231150000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -50591,7 +50591,7 @@
       <value>7.0</value>
     </star-rating>
   </programme>
-  <programme start="20261231150000 -0500" stop="20261231153000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20261231150000 -0500" stop="20261231160000 -0500" channel="TVC.ec"><title lang="es">Rosa de Guadalupe</title></programme><programme start="20261231150000 -0600" stop="20261231160000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261231150000 -0500" stop="20261231160000 -0500" channel="TVC.ec"><title lang="es">Rosa de Guadalupe</title></programme><programme start="20261231150000 -0600" stop="20261231160000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">Clase ejecutiva</title>
   </programme>
   <programme start="20261231150000 -0600" stop="20261231153000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -50782,7 +50782,7 @@
     <sub-title lang="es">Magideslumbrante; Muestra tu hechizo</sub-title>
     <episode-num system="onscreen">S1 E2</episode-num>
   </programme>
-  <programme start="20261231153000 -0500" stop="20261231163000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Secretos</title></programme><programme start="20261231153000 -0600" stop="20261231160000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231153000 -0500" stop="20261231163000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Milagros</title></programme><programme start="20261231153000 -0600" stop="20261231160000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Enlaces: Ventana Abierta Al Mundo Digital</title>
   </programme>
   <programme start="20261231153000 -0600" stop="20261231160000 -0600" channel="Canal.ESNE.TV.ec">
@@ -51062,7 +51062,7 @@
   <programme start="20261231162900 -0600" stop="20261231165900 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Mejores enemigas</title>
   </programme>
-  <programme start="20261231163000 -0500" stop="20261231173000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Milagros</title></programme><programme start="20261231163000 -0500" stop="20261231170000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231163000 -0600" stop="20261231170000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261231163000 -0500" stop="20261231170000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20261231163000 -0500" stop="20261231170000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231163000 -0600" stop="20261231170000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">Testigo Directo</title>
   </programme>
   <programme start="20261231163000 -0600" stop="20261231170000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -51154,7 +51154,7 @@
   <programme start="20261231165900 -0600" stop="20261231172900 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Vampirina Una Vampirina adolescente</title>
   </programme>
-  <programme start="20261231170000 -0500" stop="20261231180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20261231170000 -0500" stop="20261231173000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231170000 -0500" stop="20261231180000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261231170000 -0600" stop="20261231210000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261231170000 -0500" stop="20261231180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261231170000 -0500" stop="20261231180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20261231170000 -0500" stop="20261231173000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20261231170000 -0500" stop="20261231180000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261231170000 -0600" stop="20261231210000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261231170000 -0600" stop="20261231171500 -0600" channel="Canal.Antena.3.ec">
@@ -51387,7 +51387,7 @@
   <programme start="20261231172900 -0600" stop="20261231180000 -0600" channel="Canal.Disney.Channel.(Ecuador).ec">
     <title lang="es">Jessie</title>
   </programme>
-  <programme start="20261231173000 -0500" stop="20261231180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20261231173000 -0500" stop="20261231180000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261231173000 -0600" stop="20261231180000 -0600" channel="Canal.Caracol.Internacional.ec">
+  <programme start="20261231173000 -0500" stop="20261231180000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20261231173000 -0600" stop="20261231180000 -0600" channel="Canal.Caracol.Internacional.ec">
     <title lang="es">El Diario de Diana</title>
   </programme>
   <programme start="20261231173000 -0600" stop="20261231180000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -51868,7 +51868,7 @@
   <programme start="20261231185500 -0600" stop="20261231195000 -0600" channel="Canal.Telehit.ec">
     <title lang="es">Rocool-A</title>
   </programme>
-  <programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="TVC.ec"><title lang="es">Guardian de mi Vida</title></programme><programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261231190000 -0600" stop="20261231193000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Ojitos hechiceros</title></programme><programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="TVC.ec"><title lang="es">Guardian de mi Vida</title></programme><programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261231190000 -0500" stop="20261231200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20261231190000 -0600" stop="20261231193000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">DW Noticias</title>
   </programme>
   <programme start="20261231190000 -0600" stop="20261231193000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -52298,7 +52298,7 @@
     <title lang="es">Adventure Time: Side Quests</title>
     <sub-title lang="es">Island of Shame</sub-title>
   </programme>
-  <programme start="20261231210000 -0500" stop="20261231220000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Ojitos hechiceros</title></programme><programme start="20261231210000 -0500" stop="20261231223000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Escape Perfecto</title></programme><programme start="20261231210000 -0500" stop="20261231223000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Escape perfecto</title></programme><programme start="20261231210000 -0600" stop="20270101010000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20261231210000 -0500" stop="20261231213000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Combo Amarillo</title></programme><programme start="20261231210000 -0500" stop="20261231223000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Escape Perfecto</title></programme><programme start="20261231210000 -0500" stop="20261231223000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Escape perfecto</title></programme><programme start="20261231210000 -0600" stop="20270101010000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20261231210000 -0600" stop="20261231213000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -52441,7 +52441,7 @@
   <programme start="20261231212800 -0600" stop="20261231213900 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Hora de aventura</title>
   </programme>
-  <programme start="20261231213000 -0600" stop="20261231215500 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
+  <programme start="20261231213000 -0500" stop="20261231220000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Combo Amarillo</title></programme><programme start="20261231213000 -0600" stop="20261231215500 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
     <title lang="es">South Park</title>
     <sub-title lang="es">T20-E3 Los condenados</sub-title>
   </programme>
@@ -52519,7 +52519,7 @@
     <sub-title lang="es">La guía de Richard</sub-title>
     <episode-num system="onscreen">S14 E7</episode-num>
   </programme>
-  <programme start="20261231220000 -0500" stop="20261231223000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Combo Amarillo</title></programme><programme start="20261231220000 -0500" stop="20261231230000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias</title></programme><programme start="20261231220000 -0600" stop="20261231230000 -0600" channel="Canal.ESPN.4.(Ecuador).ec">
+  <programme start="20261231220000 -0500" stop="20261231223000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261231220000 -0500" stop="20270101003000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261231220000 -0500" stop="20261231230000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias</title></programme><programme start="20261231220000 -0600" stop="20261231230000 -0600" channel="Canal.ESPN.4.(Ecuador).ec">
     <title lang="es">Wimbledon Official Film 2026</title>
   </programme>
   <programme start="20261231220000 -0600" stop="20261231223000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -52594,7 +52594,7 @@
     <title lang="es">El privilegio de amarRepetición</title>
     <episode-num system="onscreen">E90</episode-num>
   </programme>
-  <programme start="20261231223000 -0500" stop="20261231230000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Combo Amarillo</title></programme><programme start="20261231223000 -0500" stop="20261231230000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Enchufe TV</title></programme><programme start="20261231223000 -0500" stop="20261231233000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Perdidos de amor</title></programme><programme start="20261231223000 -0600" stop="20261231230000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20261231223000 -0500" stop="20261231230000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261231223000 -0500" stop="20261231230000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Enchufe TV</title></programme><programme start="20261231223000 -0500" stop="20261231233000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Perdidos de amor</title></programme><programme start="20261231223000 -0600" stop="20261231230000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Economía</title>
   </programme>
   <programme start="20261231223000 -0600" stop="20261231230000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -52659,7 +52659,7 @@
     <sub-title lang="es">Extra-Huevordinario</sub-title>
     <episode-num system="onscreen">S3 E17</episode-num>
   </programme>
-  <programme start="20261231230000 -0500" stop="20261231233000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261231230000 -0500" stop="20270101013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">En Contacto</title></programme><programme start="20261231230000 -0500" stop="20270101000000 -0500" channel="TVC.ec"><title lang="es">Laura</title></programme><programme start="20261231230000 -0500" stop="20270101000000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Días Para Enamorarnos</title></programme><programme start="20261231230000 -0600" stop="20270101020000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20261231230000 -0500" stop="20261231233000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261231230000 -0500" stop="20270101000000 -0500" channel="TVC.ec"><title lang="es">Laura</title></programme><programme start="20261231230000 -0500" stop="20270101000000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Días Para Enamorarnos</title></programme><programme start="20261231230000 -0600" stop="20270101020000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Aquí no hay quién viva</title>
   </programme>
   <programme start="20261231230000 -0600" stop="20261231233000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -52735,7 +52735,7 @@
     <title lang="es">SpongeBob SquarePants</title>
     <sub-title lang="es">T3-E10 Biscuit Ballyhoo / Student Driver Survivor</sub-title>
   </programme>
-  <programme start="20261231233000 -0500" stop="20270101000000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20261231233000 -0500" stop="20270101000000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Enchufe TV</title></programme><programme start="20261231233000 -0600" stop="20261231235000 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
+  <programme start="20261231233000 -0500" stop="20270101000000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20261231233000 -0500" stop="20270101000000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Enchufe TV</title></programme><programme start="20261231233000 -0600" stop="20261231235000 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
     <title lang="es">South Park</title>
     <sub-title lang="es">T21-E2 Bájalo</sub-title>
   </programme>
@@ -52846,7 +52846,7 @@
     <title lang="es">Star Wars: Aventuras de Jóvenes Jedi</title>
     <episode-num system="onscreen">S1 E22</episode-num>
   </programme>
-  <programme start="20270101000000 -0500" stop="20270101003000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101000000 -0500" stop="20270101010000 -0500" channel="TVC.ec"><title lang="es">NCIS Los Angeles</title></programme><programme start="20270101000000 -0500" stop="20270101013000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">CSI Miami</title></programme><programme start="20270101000000 -0500" stop="20270101013000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">CSI Miami</title></programme><programme start="20270101000000 -0600" stop="20270101003000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101000000 -0500" stop="20270101003000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los Tomalá Cabeza influencers</title></programme><programme start="20270101000000 -0500" stop="20270101010000 -0500" channel="TVC.ec"><title lang="es">NCIS Los Angeles</title></programme><programme start="20270101000000 -0500" stop="20270101013000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">CSI Miami</title></programme><programme start="20270101000000 -0500" stop="20270101013000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">CSI Miami</title></programme><programme start="20270101000000 -0600" stop="20270101003000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">DW Noticias</title>
   </programme>
   <programme start="20270101000000 -0600" stop="20270101010000 -0600" channel="Canal.ESPN.4.(Ecuador).ec">
@@ -52982,7 +52982,7 @@
   <programme start="20270101002500 -0600" stop="20270101012000 -0600" channel="Canal.Telehit.ec">
     <title lang="es">Double play</title>
   </programme>
-  <programme start="20270101003000 -0500" stop="20270101010000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101003000 -0600" stop="20270101010000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101003000 -0500" stop="20270101013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101003000 -0600" stop="20270101010000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">RPM</title>
   </programme>
   <programme start="20270101003000 -0600" stop="20270101010000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -53147,7 +53147,7 @@
       <value>7.0</value>
     </star-rating>
   </programme>
-  <programme start="20270101010000 -0500" stop="20270101013000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los Tomalá Cabeza influencers</title></programme><programme start="20270101010000 -0500" stop="20270101020000 -0500" channel="TVC.ec"><title lang="es">The Walking Dead</title></programme><programme start="20270101010000 -0600" stop="20270101050000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20270101010000 -0500" stop="20270101020000 -0500" channel="TVC.ec"><title lang="es">The Walking Dead</title></programme><programme start="20270101010000 -0600" stop="20270101050000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20270101010000 -0600" stop="20270101012500 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
@@ -53374,7 +53374,7 @@
     <title lang="es">Deer Squad</title>
     <sub-title lang="es">T4-E1 Out of the Ice Part 1 &amp; 2</sub-title>
   </programme>
-  <programme start="20270101013000 -0500" stop="20270101023000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101013000 -0500" stop="20270101024500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 2da Emisión</title></programme><programme start="20270101013000 -0500" stop="20270101024500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 2da Emisión (RP)</title></programme><programme start="20270101013000 -0600" stop="20270101020000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101013000 -0500" stop="20270101020000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20270101013000 -0500" stop="20270101024500 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 2da Emisión</title></programme><programme start="20270101013000 -0500" stop="20270101024500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 2da Emisión (RP)</title></programme><programme start="20270101013000 -0600" stop="20270101020000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">¿Cómo te afecta?</title>
   </programme>
   <programme start="20270101013000 -0600" stop="20270101020000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -53498,7 +53498,7 @@
     <sub-title lang="es">El invento de Ariel; Remy el huésped</sub-title>
     <episode-num system="onscreen">S1 E12</episode-num>
   </programme>
-  <programme start="20270101020000 -0500" stop="20270101030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20270101020000 -0600" stop="20270101050000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20270101020000 -0500" stop="20270101030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20270101020000 -0500" stop="20270101030000 -0500" channel="TVC.ec"><title lang="es">NCIS New Orleans</title></programme><programme start="20270101020000 -0600" stop="20270101050000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Aquí no hay quién viva</title>
   </programme>
   <programme start="20270101020000 -0600" stop="20270101023000 -0600" channel="Canal.DW.(Latinoamérica).ec">
@@ -53584,7 +53584,7 @@
     <sub-title lang="es">Conoce tu fusión</sub-title>
     <episode-num system="onscreen">S4 E2</episode-num>
   </programme>
-  <programme start="20270101023000 -0500" stop="20270101030000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20270101023000 -0600" stop="20270101030000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101023000 -0600" stop="20270101030000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Enlaces: Ventana Abierta Al Mundo Digital</title>
   </programme>
   <programme start="20270101023000 -0600" stop="20270101030000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -53844,7 +53844,7 @@
     <title lang="es">The Patrick Star Show</title>
     <sub-title lang="es">T5-E4 Make Yourself Pat Home / Accidentally In Love</sub-title>
   </programme>
-  <programme start="20270101040000 -0500" stop="20270101050000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20270101040000 -0500" stop="20270101050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20270101040000 -0500" stop="20270101043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo soy Tu Madre</title></programme><programme start="20270101040000 -0500" stop="20270101043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo soy tu Madre</title></programme><programme start="20270101040000 -0600" stop="20270101043000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101040000 -0500" stop="20270101050000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20270101040000 -0500" stop="20270101050000 -0500" channel="TVC.ec"><title lang="es">Educa</title></programme><programme start="20270101040000 -0500" stop="20270101043000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Yo soy Tu Madre</title></programme><programme start="20270101040000 -0500" stop="20270101043000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Yo soy tu Madre</title></programme><programme start="20270101040000 -0600" stop="20270101043000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Hecho en Alemania</title>
   </programme>
   <programme start="20270101040000 -0600" stop="20270101043000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -54085,7 +54085,7 @@
     <title lang="es">Blue's Clues &amp; You</title>
     <sub-title lang="es">T5-E2 Welcome to Camp Clue</sub-title>
   </programme>
-  <programme start="20270101050000 -0500" stop="20270101060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Televistazo</title></programme><programme start="20270101050000 -0500" stop="20270101054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20270101050000 -0500" stop="20270101053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101050000 -0500" stop="20270101053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101050000 -0600" stop="20270101090000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20270101050000 -0500" stop="20270101053000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Medita conmigo</title></programme><programme start="20270101050000 -0500" stop="20270101054500 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Reprise</title></programme><programme start="20270101050000 -0500" stop="20270101053000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101050000 -0500" stop="20270101053000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101050000 -0600" stop="20270101090000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20270101050000 -0600" stop="20270101060000 -0600" channel="Canal.Antena.3.ec">
@@ -54289,7 +54289,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20270101053000 -0500" stop="20270101060000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101053000 -0500" stop="20270101055500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101053000 -0600" stop="20270101060000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101053000 -0500" stop="20270101060000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Saberes milenarios</title></programme><programme start="20270101053000 -0500" stop="20270101060000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101053000 -0500" stop="20270101055500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101053000 -0600" stop="20270101060000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Euromaxx - vida y cultura en Europa</title>
   </programme>
   <programme start="20270101053000 -0600" stop="20270101060000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -54410,7 +54410,7 @@
     <sub-title lang="es">Peleadores y estrategas</sub-title>
     <episode-num system="onscreen">S1 E5</episode-num>
   </programme>
-  <programme start="20270101055500 -0500" stop="20270101070000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 1ra Emisión Local</title></programme><programme start="20270101060000 -0500" stop="20270101063000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Medita conmigo</title></programme><programme start="20270101060000 -0500" stop="20270101070000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 1ra Emisión Local</title></programme><programme start="20270101060000 -0600" stop="20270101080000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20270101055500 -0500" stop="20270101070000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 1ra Emisión Local</title></programme><programme start="20270101060000 -0500" stop="20270101063000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Crecer sin límites</title></programme><programme start="20270101060000 -0500" stop="20270101070000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 1ra Emisión Local</title></programme><programme start="20270101060000 -0600" stop="20270101080000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Zapeando</title>
   </programme>
   <programme start="20270101060000 -0600" stop="20270101060200 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
@@ -54630,7 +54630,7 @@
     <sub-title lang="es">El Gran Error de Nubs / El Rescate del Jedi</sub-title>
     <episode-num system="onscreen">S2 E4</episode-num>
   </programme>
-  <programme start="20270101063000 -0500" stop="20270101070000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Saberes milenarios</title></programme><programme start="20270101063000 -0600" stop="20270101064100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101063000 -0500" stop="20270101070000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Vive al máximo</title></programme><programme start="20270101063000 -0600" stop="20270101064100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Un show más: Las cintas perdidas</title>
     <episode-num system="onscreen">S1 E8</episode-num>
   </programme>
@@ -54694,7 +54694,7 @@
     <title lang="es">Nathan al rescate</title>
     <sub-title lang="es">T1-E1 Tienda de yogurt / Pizzería</sub-title>
   </programme>
-  <programme start="20270101070000 -0500" stop="20270101073000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Crecer sin límites</title></programme><programme start="20270101070000 -0500" stop="20270101080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20270101070000 -0500" stop="20270101073000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Nacional I</title></programme><programme start="20270101070000 -0500" stop="20270101073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Nacional I</title></programme><programme start="20270101070000 -0600" stop="20270101071100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101070000 -0500" stop="20270101073000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">De esto no se habla en la mesa</title></programme><programme start="20270101070000 -0500" stop="20270101080000 -0500" channel="TVC.ec"><title lang="es">TVC Noticias Primera Emisión</title></programme><programme start="20270101070000 -0500" stop="20270101073000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Nacional I</title></programme><programme start="20270101070000 -0500" stop="20270101073000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Nacional I</title></programme><programme start="20270101070000 -0600" stop="20270101071100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Escandalosos</title>
     <sub-title lang="es">Nuestras cosas</sub-title>
     <episode-num system="onscreen">S1 E1</episode-num>
@@ -54823,7 +54823,7 @@
     <sub-title lang="es">Molestando; Shaun; Papi robot</sub-title>
     <episode-num system="onscreen">S1</episode-num>
   </programme>
-  <programme start="20270101073000 -0500" stop="20270101080000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Vive al máximo</title></programme><programme start="20270101073000 -0500" stop="20270101080000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20270101073000 -0500" stop="20270101080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101073000 -0500" stop="20270101080000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Energía pilates</title></programme><programme start="20270101073000 -0500" stop="20270101080000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20270101073000 -0500" stop="20270101080000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Entrevistas en 24 Horas</title></programme><programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Enfoque Europa: Países, gente, destinos</title>
   </programme>
   <programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="Canal.ESPN.4.(Ecuador).ec">
@@ -54951,7 +54951,7 @@
       <value>6.0</value>
     </star-rating>
   </programme>
-  <programme start="20270101080000 -0500" stop="20270101083000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">De esto no se habla en la mesa</title></programme><programme start="20270101080000 -0500" stop="20270101093000 -0500" channel="TVC.ec"><title lang="es">TVC En La Comunidad</title></programme><programme start="20270101080000 -0500" stop="20270101093000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 2da Emisión Local</title></programme><programme start="20270101080000 -0500" stop="20270101093000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 2da Emisión Local</title></programme><programme start="20270101080000 -0600" stop="20270101084500 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20270101080000 -0500" stop="20270101083000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Vive fit</title></programme><programme start="20270101080000 -0500" stop="20270101093000 -0500" channel="TVC.ec"><title lang="es">TVC En La Comunidad</title></programme><programme start="20270101080000 -0500" stop="20270101093000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas 2da Emisión Local</title></programme><programme start="20270101080000 -0500" stop="20270101093000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas 2da Emisión Local</title></programme><programme start="20270101080000 -0600" stop="20270101084500 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Noticias 1</title>
   </programme>
   <programme start="20270101080000 -0600" stop="20270101080200 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
@@ -55113,7 +55113,7 @@
     <sub-title lang="es">El patito de goma desastroso de Minnie</sub-title>
     <episode-num system="onscreen">S1 E19</episode-num>
   </programme>
-  <programme start="20270101083000 -0500" stop="20270101090000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Energía pilates</title></programme><programme start="20270101083000 -0600" stop="20270101084100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101083000 -0500" stop="20270101090000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Del huerto a la mesa</title></programme><programme start="20270101083000 -0600" stop="20270101084100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">El maravillosamente extraño mundo de Gumball</title>
     <sub-title lang="es">El castigo</sub-title>
     <episode-num system="onscreen">S2 E9</episode-num>
@@ -55254,7 +55254,7 @@
   <programme start="20270101085800 -0600" stop="20270101100500 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
     <title lang="es">Lilo y Stitch 2: Stitch en corto circuito</title>
   </programme>
-  <programme start="20270101090000 -0500" stop="20270101093000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Vive fit</title></programme><programme start="20270101090000 -0600" stop="20270101130000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20270101090000 -0500" stop="20270101093000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Pan Nuestro</title></programme><programme start="20270101090000 -0600" stop="20270101130000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20270101090000 -0600" stop="20270101091000 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
@@ -55429,7 +55429,7 @@
     <title lang="es">LA FEA MAS BELLA</title>
     <episode-num system="onscreen">E116</episode-num>
   </programme>
-  <programme start="20270101093000 -0500" stop="20270101100000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Del huerto a la mesa</title></programme><programme start="20270101093000 -0500" stop="20270101110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20270101093000 -0500" stop="20270101120000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">esTAmañana</title></programme><programme start="20270101093000 -0500" stop="20270101120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20270101093000 -0600" stop="20270101100000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101093000 -0500" stop="20270101100000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Combo</title></programme><programme start="20270101093000 -0500" stop="20270101110000 -0500" channel="TVC.ec"><title lang="es">Buenos Días TVC</title></programme><programme start="20270101093000 -0500" stop="20270101120000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">esTAmañana</title></programme><programme start="20270101093000 -0500" stop="20270101120000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">esTAmañana</title></programme><programme start="20270101093000 -0600" stop="20270101100000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">En Forma</title>
   </programme>
   <programme start="20270101093000 -0600" stop="20270101100000 -0600" channel="Canal.Ve.Plus.(Latinoamérica).ec">
@@ -55544,7 +55544,7 @@
     <title lang="es">The Exes</title>
     <sub-title lang="es">T3-E9 La mano que roba la cuna</sub-title>
   </programme>
-  <programme start="20270101100000 -0500" stop="20270101103000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Pan Nuestro</title></programme><programme start="20270101100000 -0600" stop="20270101101100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101100000 -0500" stop="20270101103000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20270101100000 -0600" stop="20270101101100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Los Jóvenes Titanes En Acción</title>
     <sub-title lang="es">Buscando a Aquaman</sub-title>
     <desc lang="es">¡Estos titanes adolescentes están en movimiento! Justo después de hacer un sándwich. O jugar algunos videojuegos. Espera, hay que lavar ropa. "¡No lo es!" Después de eso, definitivamente lucharán contra algún crimen. Tal vez… ¡Teen Titans Go! presenta el regreso de Robin, Starfire, Raven, Chico Bestia y Cyborg en nuevas aventuras cómicas. Estos cinco adolescentes superhéroes tienen más que solo superpoderes: ¡tienen quehaceres de gran tamaño y no tienen supervisión! Salvar el mundo puede parecer un gran problema, pero después de luchar contra el mal todo el día en Jump City, lo último que quieren hacer estos adolescentes es pelear por el remoto hogar de Titans Tower o tener que limpiar después de una maratón de pizza. Así que prepárate para el caos cómico marcado por bromas mientras los adolescentes se molestan mutuamente, con un poco de lucha contra el crimen. A menos que haya algo bueno en la televisión….</desc>
@@ -55741,7 +55741,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20270101103000 -0500" stop="20270101110000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Combo</title></programme><programme start="20270101103000 -0600" stop="20270101110000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101103000 -0500" stop="20270101110000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101103000 -0600" stop="20270101110000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Enlaces: Ventana Abierta Al Mundo Digital</title>
   </programme>
   <programme start="20270101103000 -0600" stop="20270101105700 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
@@ -55862,7 +55862,7 @@
     <sub-title lang="es">Perros de juguete; Problemas helados</sub-title>
     <episode-num system="onscreen">S3 E11</episode-num>
   </programme>
-  <programme start="20270101110000 -0500" stop="20270101113000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20270101110000 -0500" stop="20270101120000 -0500" channel="TVC.ec"><title lang="es">Perdóname</title></programme><programme start="20270101110000 -0600" stop="20270101110800 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101110000 -0500" stop="20270101113000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101110000 -0500" stop="20270101120000 -0500" channel="TVC.ec"><title lang="es">Perdóname</title></programme><programme start="20270101110000 -0600" stop="20270101110800 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">El mundo de Craig</title>
     <sub-title lang="es">El Rey del pasado y el futuro</sub-title>
     <episode-num system="onscreen">S5 E2</episode-num>
@@ -55983,7 +55983,7 @@
     <title lang="es">El vecindario</title>
     <sub-title lang="es">T1-E9 Bienvenidos a la invitada a cenar</sub-title>
   </programme>
-  <programme start="20270101113000 -0500" stop="20270101120000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101113000 -0600" stop="20270101114100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101113000 -0500" stop="20270101120000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los Tomalá Cabeza influencers</title></programme><programme start="20270101113000 -0600" stop="20270101114100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Clarence</title>
     <sub-title lang="es">Compañeros de limpieza</sub-title>
     <episode-num system="onscreen">S1 E36</episode-num>
@@ -56081,7 +56081,7 @@
     <sub-title lang="es">Go With the Lava Flow; An Un-bee-lievable Rosh Hashanah</sub-title>
     <episode-num system="onscreen">S2 E27</episode-num>
   </programme>
-  <programme start="20270101120000 -0500" stop="20270101123000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">3 Familias</title></programme><programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20270101120000 -0600" stop="20270101121000 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="TVC.ec"><title lang="es">El Privilegio de Amar</title></programme><programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20270101120000 -0500" stop="20270101130000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Por Amar Sin Ley</title></programme><programme start="20270101120000 -0600" stop="20270101121000 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Los Jóvenes Titanes En Acción</title>
     <desc lang="es">¡Estos titanes adolescentes están en movimiento! Justo después de hacer un sándwich. O jugar algunos videojuegos. Espera, hay que lavar ropa. "¡No lo es!" Después de eso, definitivamente lucharán contra algún crimen. Tal vez… ¡Teen Titans Go! presenta el regreso de Robin, Starfire, Raven, Chico Bestia y Cyborg en nuevas aventuras cómicas. Estos cinco adolescentes superhéroes tienen más que solo superpoderes: ¡tienen quehaceres de gran tamaño y no tienen supervisión! Salvar el mundo puede parecer un gran problema, pero después de luchar contra el mal todo el día en Jump City, lo último que quieren hacer estos adolescentes es pelear por el remoto hogar de Titans Tower o tener que limpiar después de una maratón de pizza. Así que prepárate para el caos cómico marcado por bromas mientras los adolescentes se molestan mutuamente, con un poco de lucha contra el crimen. A menos que haya algo bueno en la televisión….</desc>
     <credits>
@@ -56201,7 +56201,7 @@
     <sub-title lang="es">La shell-ebración de Cumpleaños de Crabitha; Actualización a la Dax</sub-title>
     <episode-num system="onscreen">S2 E3</episode-num>
   </programme>
-  <programme start="20270101123000 -0500" stop="20270101130000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los Tomalá Cabeza influencers</title></programme><programme start="20270101123000 -0600" stop="20270101125500 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
+  <programme start="20270101123000 -0600" stop="20270101125500 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
     <title lang="es">Spin City</title>
     <sub-title lang="es">T5-E7 Lost and Found</sub-title>
   </programme>
@@ -56340,7 +56340,7 @@
       <value>5.0</value>
     </star-rating>
   </programme>
-  <programme start="20270101130000 -0500" stop="20270101140000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20270101130000 -0500" stop="20270101140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20270101130000 -0500" stop="20270101135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20270101130000 -0500" stop="20270101135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20270101130000 -0600" stop="20270101170000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20270101130000 -0500" stop="20270101133000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20270101130000 -0500" stop="20270101140000 -0500" channel="TVC.ec"><title lang="es">Cuando Los Ángeles Caen</title></programme><programme start="20270101130000 -0500" stop="20270101135000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20270101130000 -0500" stop="20270101135000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">24 Horas Emisión Central</title></programme><programme start="20270101130000 -0600" stop="20270101170000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20270101130000 -0600" stop="20270101144500 -0600" channel="Canal.DHE.ec">
@@ -56519,7 +56519,7 @@
     <sub-title lang="es">La resurrección del Krew</sub-title>
     <episode-num system="onscreen">S14 E9</episode-num>
   </programme>
-  <programme start="20270101133000 -0600" stop="20270101133500 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101133000 -0500" stop="20270101143000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Secretos</title></programme><programme start="20270101133000 -0600" stop="20270101133500 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Un show más</title>
     <sub-title lang="es">En la casa</sub-title>
     <episode-num system="onscreen">S3</episode-num>
@@ -56633,7 +56633,7 @@
     <sub-title lang="es">Tiro con rebote</sub-title>
     <episode-num system="onscreen">S5 E10</episode-num>
   </programme>
-  <programme start="20270101140000 -0500" stop="20270101143000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Punto límite</title></programme><programme start="20270101140000 -0500" stop="20270101150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20270101140000 -0600" stop="20270101144500 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20270101140000 -0500" stop="20270101150000 -0500" channel="TVC.ec"><title lang="es">Acorralada</title></programme><programme start="20270101140000 -0600" stop="20270101144500 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">Noticias 2</title>
   </programme>
   <programme start="20270101140000 -0600" stop="20270101141100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
@@ -56744,7 +56744,7 @@
     <title lang="es">Tim Rex in Space</title>
     <sub-title lang="es">T2-E6 Roadtrip / Tickets / Talent Show</sub-title>
   </programme>
-  <programme start="20270101143000 -0500" stop="20270101153000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Secretos</title></programme><programme start="20270101143000 -0500" stop="20270101150000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20270101143000 -0500" stop="20270101144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20270101143000 -0600" stop="20270101144500 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101143000 -0500" stop="20270101153000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Milagros</title></programme><programme start="20270101143000 -0500" stop="20270101150000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">En Corto</title></programme><programme start="20270101143000 -0500" stop="20270101144500 -0500" channel="TeleamazonasQuito.ec"><title lang="es">En Corto</title></programme><programme start="20270101143000 -0600" stop="20270101144500 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Summer Memories</title>
     <sub-title lang="es">La misma canción de siempre</sub-title>
   </programme>
@@ -57066,7 +57066,7 @@
       <value>8.0</value>
     </star-rating>
   </programme>
-  <programme start="20270101153000 -0500" stop="20270101163000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Milagros</title></programme><programme start="20270101153000 -0600" stop="20270101154500 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101153000 -0500" stop="20270101160000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Combo Amarillo</title></programme><programme start="20270101153000 -0600" stop="20270101154500 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">Todo deporte</title>
   </programme>
   <programme start="20270101153000 -0600" stop="20270101160000 -0600" channel="Canal.Ve.Plus.(Latinoamérica).ec">
@@ -57257,7 +57257,7 @@
     <title lang="es">LA FEA MAS BELLARepetición</title>
     <episode-num system="onscreen">E116</episode-num>
   </programme>
-  <programme start="20270101160000 -0500" stop="20270101170000 -0500" channel="TVC.ec"><title lang="es">Caso Cerrado</title></programme><programme start="20270101160000 -0600" stop="20270101161100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101160000 -0500" stop="20270101163000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20270101160000 -0500" stop="20270101170000 -0500" channel="TVC.ec"><title lang="es">Caso Cerrado</title></programme><programme start="20270101160000 -0600" stop="20270101161100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">El maravillosamente extraño mundo de Gumball</title>
     <sub-title lang="es">El castigo</sub-title>
     <episode-num system="onscreen">S2 E9</episode-num>
@@ -57355,7 +57355,7 @@
     <sub-title lang="es">La Carta</sub-title>
     <episode-num system="onscreen">S1 E13</episode-num>
   </programme>
-  <programme start="20270101163000 -0500" stop="20270101170000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">El Combo Amarillo</title></programme><programme start="20270101163000 -0500" stop="20270101170000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101163000 -0600" stop="20270101164100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
+  <programme start="20270101163000 -0500" stop="20270101170000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20270101163000 -0500" stop="20270101170000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101163000 -0600" stop="20270101164100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
     <title lang="es">Un show más</title>
     <sub-title lang="es">Tonto encierro</sub-title>
     <episode-num system="onscreen">S7 E33</episode-num>
@@ -57429,7 +57429,7 @@
     <sub-title lang="es">Acábalos con gentileza</sub-title>
     <episode-num system="onscreen">S8 E24</episode-num>
   </programme>
-  <programme start="20270101170000 -0500" stop="20270101173000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Así pasa</title></programme><programme start="20270101170000 -0500" stop="20270101180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20270101170000 -0500" stop="20270101173000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101170000 -0500" stop="20270101180000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101170000 -0600" stop="20270101210000 -0600" channel="Canal.AMC.(Ecuador).ec">
+  <programme start="20270101170000 -0500" stop="20270101180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20270101170000 -0500" stop="20270101180000 -0500" channel="TVC.ec"><title lang="es">Esmeralda</title></programme><programme start="20270101170000 -0500" stop="20270101173000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chapulín Colorado</title></programme><programme start="20270101170000 -0500" stop="20270101180000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101170000 -0600" stop="20270101210000 -0600" channel="Canal.AMC.(Ecuador).ec">
     <title lang="es">Canal no disponible</title>
   </programme>
   <programme start="20270101170000 -0600" stop="20270101171100 -0600" channel="Canal.Cartoon.Network.(Ecuador).ec">
@@ -57577,7 +57577,7 @@
     <title lang="es">Adventure Time: Side Quests</title>
     <episode-num system="onscreen">S1 E18</episode-num>
   </programme>
-  <programme start="20270101173000 -0500" stop="20270101180000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Programa Pagado</title></programme><programme start="20270101173000 -0500" stop="20270101180000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101173000 -0600" stop="20270101183000 -0600" channel="Canal.Antena.3.ec">
+  <programme start="20270101173000 -0500" stop="20270101180000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">El Chavo del Ocho</title></programme><programme start="20270101173000 -0600" stop="20270101183000 -0600" channel="Canal.Antena.3.ec">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Un programa de concursos presentado por Jorge Fernández donde tres concursantes deben de adivinar las letras que forman una palabra o frase con la ayuda de una ruleta que tiene 24 opciones diferentes en donde el participante puede decir la palabra o frase que él cree que es o si no seguir rodando la ruleta siempre y cuanto le dé opción de seguir ya sea comprando una letra o adivinado directamente la palabra o frase.Además a diario los concursantes tendrán la opción de ganar un automóvil al cual uno de los tres concursantes podrá optar por ese juego.</desc>
     <credits>
@@ -57716,7 +57716,7 @@
     <sub-title lang="es">Los Supergatitos y el accidente de Sparks; Los Supergatitos y la pancita de Bitsy</sub-title>
     <episode-num system="onscreen">S1 E18</episode-num>
   </programme>
-  <programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Los García</title></programme><programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="TVC.ec"><title lang="es">Mi Verdad Oculta</title></programme><programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Papás por Conveniencia</title></programme><programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Papás por Siempre</title></programme><programme start="20270101180000 -0600" stop="20270101183000 -0600" channel="Canal.DW.(Latinoamérica).ec">
+  <programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Vistazo al 2026</title></programme><programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="TVC.ec"><title lang="es">Mi Verdad Oculta</title></programme><programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">Papás por Conveniencia</title></programme><programme start="20270101180000 -0500" stop="20270101190000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">Papás por Siempre</title></programme><programme start="20270101180000 -0600" stop="20270101183000 -0600" channel="Canal.DW.(Latinoamérica).ec">
     <title lang="es">DW Noticias</title>
   </programme>
   <programme start="20270101180000 -0600" stop="20270101183000 -0600" channel="Canal.EWTN.en.Español.ec">
@@ -58003,7 +58003,7 @@
   <programme start="20270101185900 -0600" stop="20270101193000 -0600" channel="Canal.Disney.Junior.(Ecuador).ec">
     <title lang="es">¡Hola, A.J.!</title>
   </programme>
-  <programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="EcuavisaInternacional.ec"><title lang="es">Vistazo al 2026</title></programme><programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="TVC.ec"><title lang="es">Mi Rival</title></programme><programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20270101190000 -0600" stop="20270101192000 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
+  <programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="TVC.ec"><title lang="es">Mi Rival</title></programme><programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="TeleamazonasGuayaquil.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20270101190000 -0500" stop="20270101200000 -0500" channel="TeleamazonasQuito.ec"><title lang="es">100 Ecuatorianos Dicen</title></programme><programme start="20270101190000 -0600" stop="20270101192000 -0600" channel="Canal.Comedy.Central.(Ecuador).ec">
     <title lang="es">Becker</title>
     <sub-title lang="es">T4-E10 Fantasma de las Navidades presentes</sub-title>
   </programme>
